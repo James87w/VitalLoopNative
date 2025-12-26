@@ -6,6 +6,15 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		1ABCE65A2EF8F7F8006F13BA /* Auth in Frameworks */ = {isa = PBXBuildFile; productRef = 1ABCE6592EF8F7F8006F13BA /* Auth */; };
+		1ABCE65C2EF8F7F8006F13BA /* Functions in Frameworks */ = {isa = PBXBuildFile; productRef = 1ABCE65B2EF8F7F8006F13BA /* Functions */; };
+		1ABCE65E2EF8F7F8006F13BA /* PostgREST in Frameworks */ = {isa = PBXBuildFile; productRef = 1ABCE65D2EF8F7F8006F13BA /* PostgREST */; };
+		1ABCE6602EF8F7F8006F13BA /* Realtime in Frameworks */ = {isa = PBXBuildFile; productRef = 1ABCE65F2EF8F7F8006F13BA /* Realtime */; };
+		1ABCE6622EF8F7F8006F13BA /* Storage in Frameworks */ = {isa = PBXBuildFile; productRef = 1ABCE6612EF8F7F8006F13BA /* Storage */; };
+		1ABCE6642EF8F7F8006F13BA /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 1ABCE6632EF8F7F8006F13BA /* Supabase */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		1ABCE5F32EF8F08E006F13BA /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -29,9 +38,22 @@
 		1ABCE5FC2EF8F08E006F13BA /* VitalLoopNativeUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = VitalLoopNativeUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		1ABCE7252EFA5B18006F13BA /* Exceptions for "VitalLoopNative" folder in "VitalLoopNative" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			platformFiltersByRelativePath = {
+				Assets.xcassets = (ios, );
+			};
+			target = 1ABCE5E22EF8F08B006F13BA /* VitalLoopNative */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		1ABCE5E52EF8F08B006F13BA /* VitalLoopNative */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				1ABCE7252EFA5B18006F13BA /* Exceptions for "VitalLoopNative" folder in "VitalLoopNative" target */,
+			);
 			path = VitalLoopNative;
 			sourceTree = "<group>";
 		};
@@ -52,6 +74,12 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1ABCE65E2EF8F7F8006F13BA /* PostgREST in Frameworks */,
+				1ABCE65C2EF8F7F8006F13BA /* Functions in Frameworks */,
+				1ABCE6642EF8F7F8006F13BA /* Supabase in Frameworks */,
+				1ABCE65A2EF8F7F8006F13BA /* Auth in Frameworks */,
+				1ABCE6622EF8F7F8006F13BA /* Storage in Frameworks */,
+				1ABCE6602EF8F7F8006F13BA /* Realtime in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -112,6 +140,12 @@
 			);
 			name = VitalLoopNative;
 			packageProductDependencies = (
+				1ABCE6592EF8F7F8006F13BA /* Auth */,
+				1ABCE65B2EF8F7F8006F13BA /* Functions */,
+				1ABCE65D2EF8F7F8006F13BA /* PostgREST */,
+				1ABCE65F2EF8F7F8006F13BA /* Realtime */,
+				1ABCE6612EF8F7F8006F13BA /* Storage */,
+				1ABCE6632EF8F7F8006F13BA /* Supabase */,
 			);
 			productName = VitalLoopNative;
 			productReference = 1ABCE5E32EF8F08B006F13BA /* VitalLoopNative.app */;
@@ -195,6 +229,9 @@
 			);
 			mainGroup = 1ABCE5DA2EF8F08B006F13BA;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				1ABCE6582EF8F7F8006F13BA /* XCRemoteSwiftPackageReference "supabase-swift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 1ABCE5E42EF8F08B006F13BA /* Products */;
 			projectDirPath = "";
@@ -393,13 +430,15 @@
 		1ABCE6072EF8F08E006F13BA /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_APPICON_NAME = ICON;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = XBWTNWSZ28;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -425,13 +464,15 @@
 		1ABCE6082EF8F08E006F13BA /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_APPICON_NAME = ICON;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = XBWTNWSZ28;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -578,6 +619,50 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		1ABCE6582EF8F7F8006F13BA /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase-community/supabase-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.5.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1ABCE6592EF8F7F8006F13BA /* Auth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1ABCE6582EF8F7F8006F13BA /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Auth;
+		};
+		1ABCE65B2EF8F7F8006F13BA /* Functions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1ABCE6582EF8F7F8006F13BA /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Functions;
+		};
+		1ABCE65D2EF8F7F8006F13BA /* PostgREST */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1ABCE6582EF8F7F8006F13BA /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = PostgREST;
+		};
+		1ABCE65F2EF8F7F8006F13BA /* Realtime */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1ABCE6582EF8F7F8006F13BA /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Realtime;
+		};
+		1ABCE6612EF8F7F8006F13BA /* Storage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1ABCE6582EF8F7F8006F13BA /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Storage;
+		};
+		1ABCE6632EF8F7F8006F13BA /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1ABCE6582EF8F7F8006F13BA /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 1ABCE5DB2EF8F08B006F13BA /* Project object */;
 }

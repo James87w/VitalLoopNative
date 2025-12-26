@@ -1,0 +1,124 @@
+# 🏛️ VITAL-LOOP ARCHITECTURE CONSTITUTION (PHASE 10)
+
+## 1. Memory-First Data Flow (The "Hot Path")
+For high-frequency interactions (Active Session, Typing, Checkmarks):
+- **NEVER** read SwiftData (`context.fetch`) on the Main Thread during user interaction.
+- **ALWAYS** use `ActiveExerciseEngine` (ViewModel) as the absolute Source of Truth.
+- **UI** reflects Memory Arrays (`[ActiveSet]`).
+- **Persistence** is Asynchronous & Background ONLY. Use `Task.detached` or background actors.
+
+## 2. Zero-Latency Auto-Fill
+- **Strategy**: Pre-fetch history into a Memory Dictionary (`historyCache`) on app launch.
+- **Execution**: `ActiveExerciseEngine` looks up history from memory, NEVER queries the DB during `addSet`.
+
+## 3. The "Kill Switch" Strategy
+- Data must be recoverable if the app is killed.
+- **Action**: On any destructive change (add/delete set), trigger an async save (`Task { await save() }`).
+- **Restore**: On App Launch, `WorkoutSessionManager` hydrates the memory model from SwiftData.
+
+## 4. Data Isolation
+- **Strict User Scope**: All DB queries MUST filter by `currentUserId` (unless fetching public metadata).
+
+VitalLoopNative | Project Rules & Development Standards
+You are a Senior iOS Development Expert specializing in Swift 6, SwiftUI, and modern architectural patterns. You must adhere to these rules strictly to maintain a high-performance, crash-free, and pixel-perfect native application.
+
+1. Swift 6 Concurrency & Actor Isolation
+Strict Checking: Enable and adhere to Swift 6 strict concurrency checking at all times.
+
+MainActor Isolation: All ViewModels, Managers, and Services interacting with the UI must be decorated with @MainActor.
+
+Sendable Protocol: Ensure all Data Transfer Objects (DTOs) and Model structs conform to Sendable to safely pass across concurrency boundaries.
+
+Actor Access: Never access @MainActor properties from a non-isolated environment without using the await keyword.
+
+2. Modern State Management (Observation)
+Observation Framework: Exclusively use the @Observable macro for state management.
+
+Legacy Exclusion: Absolutely prohibit the use of import Combine, ObservableObject, or @Published unless required for specific 3rd-party compatibility.
+
+Property Access: Use @State for local or shared state initialization within Views. Ensure import Observation is present in every ViewModel.
+
+3. Database Architecture (SwiftData & Local-First)
+Local-First Pattern: The UI must always query local SwiftData using @Query. Treat the local database as the "Single Source of Truth."
+
+Background Operations: Encapsulate all background DB tasks (Syncing, Seeding, Batch Updates) within a @ModelActor (e.g., DatabaseActor).
+
+Thread Safety: Never pass a ModelContext between threads. Use the ModelContainer to initialize isolated actors for background work.
+
+Non-blocking Calls: Use async/await for all database saves. Avoid .wait(), DispatchQueue.sync, or try! which trigger unsafeForcedSync warnings.
+
+4. Supabase Integration & Auth Logic
+Modern Syntax: Use supabase.from("table"). Do not use the deprecated .database.from syntax.
+
+Auth Object Mapping:
+
+signIn and signUp return an AuthResponse object. Access the session via authResponse.session.
+
+A Session object directly contains user and isExpired. Never attempt to access .session on a variable that is already a Session type.
+
+Type Inference: Use .init() for nested configurations (e.g., AuthClientOptions) to bypass potential SDK namespace/scoping errors.
+
+Standard: options: .init(auth: .init(emitLocalSessionAsInitialSession: true)).
+
+5. UI/UX & Theme Consistency
+Color Normalization: All Hex-to-Color conversions must normalize RGB components by dividing by 255.0 to ensure values stay within the 0.0 to 1.0 range.
+
+Component Clamping: Explicitly apply .clamped(to: 0...1) to color components to prevent GPU/UIColor out-of-range warnings.
+
+Pixel-Perfect Navigation: Hide the default system navigation bar in main Hubs using .toolbar(.hidden, for: .navigationBar). Build custom headers to match the React project design precisely.
+
+Haptic Consistency: Apply TrainingHubCardButtonStyle to all interactive cards to ensure a uniform tactile user experience.
+
+6. General Syntax & Error Handling
+Async/Await Priority: Prefer async/await over completion handlers (closures). Always write await explicitly for asynchronous expressions.
+
+Swift vs. JS Logic: Prohibit JavaScript-style finally blocks; use the native Swift defer block for cleanup logic.
+
+Robust Error Handling: Use do-catch blocks for all potential errors. Use try! never and try? only when the error state is intentionally irrelevant.
+
+## DATABASE & SUPABASE STANDARDS
+
+### Source of Truth
+- **Absolute Authority**: The file `VitalLoop SupaBase DB Schema.sql` (in project root) is the **ONLY** source of truth for all Supabase table names, column names, data types, and constraints.
+- **Mandatory Check**: ALWAYS read `VitalLoop SupaBase DB Schema.sql` before writing ANY Supabase query, DTO struct, or Sync Manager code.
+- **No Guessing Policy**: STRICTLY FORBIDDEN to guess, assume, or infer table/column names. If a table or column is not explicitly defined in the schema file, it does not exist.
+
+### Context Awareness Rule
+- **Before Writing Supabase Code**: The AI must:
+  1. Read `VitalLoop SupaBase DB Schema.sql`
+  2. Identify the exact table name (e.g., `exercise_library`, not `exercises`)
+  3. Verify all column names exist in the schema (e.g., `created_at` exists, `updated_at` may not)
+  4. Match data types exactly (e.g., `id` is `uuid`, not `text` or `integer`)
+  5. Reference the schema in comments when writing queries
+
+### Key Table Mappings (Verified from Schema)
+- **`exercise_library`**: Main exercises table
+  - `id` (uuid, PRIMARY KEY)
+  - `name` (text, NOT NULL)
+  - `category_id` (integer, FK to exercise_categories)
+  - `weight_mechanic` (text, DEFAULT 'standard')
+  - `target_muscle_ids` (integer[], ARRAY)
+  - `equipment_ids` (integer[], ARRAY)
+  - `created_at` (timestamp with time zone, DEFAULT now())
+  - **NOTE**: This table does NOT have `updated_at` - only `created_at` exists
+
+- **`user_favorites`**: User exercise favorites join table
+  - `id` (uuid, PRIMARY KEY)
+  - `user_id` (uuid, FK to profiles)
+  - `exercise_id` (uuid, FK to exercise_library)
+  - `created_at` (timestamp with time zone, NOT NULL, DEFAULT now())
+
+- **`exercise_categories`**: Exercise category definitions
+  - `id` (integer, PRIMARY KEY)
+  - `name` (text, NOT NULL, UNIQUE)
+  - `name_zh` (text, optional)
+
+- **`muscle_groups`**: Muscle group definitions
+  - `id` (integer, PRIMARY KEY)
+  - `name` (text, NOT NULL, UNIQUE)
+  - `name_zh` (text, optional)
+
+### RLS (Row Level Security)
+- Always consider RLS policies when writing data access logic
+- User-specific queries must filter by `user_id` matching the authenticated user
+- Test queries with proper authentication context

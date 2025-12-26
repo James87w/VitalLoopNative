@@ -1,0 +1,8490 @@
+[
+  {
+    "id": "951debd3-f5c6-531b-a9ae-d5639204b874",
+    "name": "1-Arm Half-Kneeling Lat Pulldown",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "1ee924d5-c9ac-50b8-8200-ffdea5762001",
+    "name": "2 Handed Kettlebell Swing",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      10
+    ]
+  },
+  {
+    "id": "9b128968-a9d0-5340-9b95-fecfd7557599",
+    "name": "3D lunge warmup",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "4e22e832-d3f9-5982-8344-d310dd085ade",
+    "name": "4-count burpees",
+    "category_id": 4,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "1fc86f1f-cccd-5c18-8150-0f4bb1ca8c2c",
+    "name": "Ab wheel",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      6
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "23b5e5fd-fbca-51d7-9707-56f178e7313b",
+    "name": "Abdominal Stabilization",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      6
+    ],
+    "equipment_ids": [
+      4
+    ]
+  },
+  {
+    "id": "1bbe6d1e-a5f3-5fef-9d59-52afa9fb60ce",
+    "name": "Abduction while standing",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "15329a82-438d-5167-97d3-81fd8e222408",
+    "name": "Alternate back lunges",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8,
+      10
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "9d898acc-bd52-5c6c-9470-05e86528fc0b",
+    "name": "Alternating bicep curls",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "d9977e56-1698-56c4-a2c6-8363a50690b4",
+    "name": "Alternating Biceps Curls With Dumbbell",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "fcff8fc1-063a-50ce-b399-b5e26bcb2725",
+    "name": "Alternating dumbbell hammer curl",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "02742112-f570-57b7-8a60-68ca101b76fe",
+    "name": "Alternating High Cable Row",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "25288418-a993-5ba2-9746-caa08fc9ea9b",
+    "name": "Alternative DB Gorilla rows",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "6c8e9ffe-2360-5684-8087-cee92ea67476",
+    "name": "Arabesque",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11,
+      8
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "2e91c225-cc1f-5c95-8f1e-ef546eb047a6",
+    "name": "Archer Pull Up",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "76f73356-10be-531b-beb5-d025e200ef72",
+    "name": "Arco femorale una gamba",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8,
+      12
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "f6c4520c-821a-5a23-98fb-70947c18a8ae",
+    "name": "Arm and Neck Stretch",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      9,
+      5
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "e28a534f-6426-5ed1-b482-8e6f477887d8",
+    "name": "Arm Raises (T/Y/I)",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      12,
+      3,
+      9
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "372e9cf3-47b7-5ecf-b079-c0ca6ecf0530",
+    "name": "Arnold Shoulder Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "caa43cc5-cd60-5dd3-965e-dae314403f97",
+    "name": "Assisted chin-ups",
+    "category_id": 1,
+    "weight_mechanic": "assisted",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "24009a05-40a5-5de0-902f-e39bf595eb09",
+    "name": "Australian pull-ups",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      1,
+      12
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "734ded92-c738-585c-ba16-b558f165c15d",
+    "name": "Axe Hold",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "58477a73-2224-5a5e-95e7-1d1e60920f8a",
+    "name": "Back bridge",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "bc2d800d-ed07-52ac-a534-cce33fdc2b16",
+    "name": "Back Extension Machine",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12,
+      3
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "e525959c-d769-5f66-81f5-ed803ebe57d1",
+    "name": "Back Lever",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      6,
+      7
+    ]
+  },
+  {
+    "id": "43e56c22-ac3d-59d6-b647-d17ecbf3e2e4",
+    "name": "Back neck stretch",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "34b1b2d3-4c03-55c8-9e86-2447b6cabba3",
+    "name": "Backward arm circles",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "3d2fa821-48a6-5417-a545-b708c6cfe961",
+    "name": "Backward shoulder rotation",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "d4bc0884-2bda-5637-9b45-aff553fe7e27",
+    "name": "Bag training",
+    "category_id": 2,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      4,
+      9
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "1c7613a4-a4a6-5229-b11f-0434c09e111f",
+    "name": "Ball crunches",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": []
+  },
+  {
+    "id": "c2ca80fa-0719-5907-94c8-be934ac5ecab",
+    "name": "Ball Slams",
+    "category_id": 4,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12,
+      14,
+      6
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "c630d702-fda0-577d-be67-ff980a09e1f6",
+    "name": "Band pull-aparts",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      11
+    ]
+  },
+  {
+    "id": "8cb66a3c-0d36-57d4-b074-18a352a547a7",
+    "name": "Barbell Ab Rollout",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "178a929c-a3a8-57a5-96f5-48cb316d2033",
+    "name": "Barbell Bench Press - NB",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "f058e874-afe4-51b4-9d22-6aab51e15398",
+    "name": "Barbell Clean and press",
+    "category_id": 7,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      4
+    ],
+    "equipment_ids": [
+      3,
+      1
+    ]
+  },
+  {
+    "id": "01790af0-fdaf-5a11-9303-b9247eda2b99",
+    "name": "Barbell Hack Squats",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "44fb57a0-8186-572d-9a61-1b74575aa059",
+    "name": "Barbell High Pull",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "f1904b39-6b27-5780-9d14-0d373dec8de8",
+    "name": "Barbell Hip Thrust",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "f584fa48-9b9a-5e5e-a7aa-bced8818b673",
+    "name": "Barbell Lunges Standing",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "d19bb708-6782-543b-91ed-ff4034e5537a",
+    "name": "Barbell Lunges Walking",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "9c538a6f-0919-5064-892f-dba5eb244ce7",
+    "name": "Barbell Reverse Wrist Curl",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      17
+    ],
+    "equipment_ids": [
+      1,
+      8
+    ]
+  },
+  {
+    "id": "f0f92fbc-4b06-51f2-867d-eedcaf9ab72c",
+    "name": "Barbell Romanian Deadlift (RDL)",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "bd7ec4cc-020a-5eb3-a88a-c0a3f6f0336d",
+    "name": "Barbell Row (Overhand)",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "eea1ba71-2245-5476-98e1-d79c32a49e7b",
+    "name": "Barbell Row (Underhand)",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "757bd626-ad56-5c5b-a073-67d692a6486c",
+    "name": "Barbell squat",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11,
+      8
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "3fdac9e8-beb1-5f62-9679-021a7c5d41e7",
+    "name": "Barbell Triceps Extension",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "26f015a1-19a6-534b-a873-5a312a64a35f",
+    "name": "Barbell Wrist Curl",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      11
+    ],
+    "equipment_ids": [
+      1,
+      8
+    ]
+  },
+  {
+    "id": "c6926e03-8f4f-5c5c-a321-4f64ec642151",
+    "name": "Battle Ropes",
+    "category_id": 2,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11,
+      8,
+      12,
+      14,
+      10,
+      6
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "c240c745-f57b-5782-b9cb-3ecb9465b182",
+    "name": "Bayesian Curl",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "0cc26649-9d46-5134-9339-da20ab02dd3e",
+    "name": "Bear crawl pull through",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      8,
+      10,
+      6
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "bc491226-09a6-54a2-b941-13c267ac137b",
+    "name": "Bear Walk",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      7,
+      4,
+      6,
+      3,
+      15,
+      5
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "b11a4bfd-5160-5210-9d99-c3a6f849c84e",
+    "name": "Bench Dips On Floor HD",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1,
+      13,
+      5
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "c3b0f11a-3ae5-5a17-ad08-49130a7c4da4",
+    "name": "Bench Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      1,
+      8
+    ]
+  },
+  {
+    "id": "2ab93628-8fac-5c5a-bd24-cb7517987b07",
+    "name": "Bench Press Narrow Grip",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": [
+      1,
+      8
+    ]
+  },
+  {
+    "id": "dcb0b440-03fd-5493-927f-12e2b6212b58",
+    "name": "Benchpress Dumbbells",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      8,
+      3
+    ]
+  },
+  {
+    "id": "ccb001b3-3ed0-5580-abc7-6780b1500079",
+    "name": "Bent High Pulls",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      9
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "8a7a38a2-553c-5d26-aec3-2efb19001fb5",
+    "name": "Bent over Cable Flye",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "50aaae98-e0f7-5a5f-b593-0457cd26caf0",
+    "name": "Bent Over Dumbbell Rows",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": [
+      8,
+      3
+    ]
+  },
+  {
+    "id": "51b2cdce-cfca-578d-89be-b03d9ef650a7",
+    "name": "Bent over row to external rotation",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "6271b6ae-bbf8-592d-a96f-d25458bc94bc",
+    "name": "Bent Over Rowing",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "61775e20-d429-5cf7-8eb4-735fbb313cd3",
+    "name": "Bent Over Rowing Reverse",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "f06b0098-bcb6-5bb2-90fd-0facde2282b2",
+    "name": "Bent-over Lateral Raises",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      8,
+      3
+    ]
+  },
+  {
+    "id": "c35b1593-a2cf-52d0-b23f-9f621c535900",
+    "name": "Biceps Close Grip Pull Down",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "7a882076-0930-53e2-902a-bfc7485134e8",
+    "name": "Biceps Curl Machine",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "5898911e-a9d6-5ab8-9b3d-8da0564b541c",
+    "name": "Biceps Curl With Cable",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "82233620-1996-5ed6-9532-3f382a2e562e",
+    "name": "Biceps Curls With Barbell",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "e48dff16-c1bb-57d7-b1e1-90e394e7e290",
+    "name": "Biceps Curls With Dumbbell",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "cda01732-4cf0-5fe3-845b-ee2575c230ec",
+    "name": "Biceps Curls With SZ-bar",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      2
+    ]
+  },
+  {
+    "id": "af60c9ba-cd31-518a-9b8f-74e0430bf835",
+    "name": "Biceps with TRX",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "feabd17c-7bb3-5d13-af3d-1b7a43d3c0c7",
+    "name": "bicycle crunches",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      6
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "8f92696d-8845-5ade-a025-63d8417df386",
+    "name": "Bird Dog",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      6
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "4e73eaf3-6c0e-50e4-8294-1efa8b1494d5",
+    "name": "Bizeps Curls Trifecta",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "f4d9a073-f507-5dc2-bf05-446957a36d99",
+    "name": "Black Widow Knee Slides",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14,
+      6
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "9a0b24a8-78e6-5982-8261-19ce1e93079b",
+    "name": "Blackroll",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": []
+  },
+  {
+    "id": "8de0b5d7-2b9b-54f4-90b0-8d7b5de15d5d",
+    "name": "Blaze",
+    "category_id": 2,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      8,
+      4,
+      10
+    ],
+    "equipment_ids": [
+      8,
+      3,
+      10,
+      7
+    ]
+  },
+  {
+    "id": "7d570bfb-5067-5dfd-a8cc-b4c269c23889",
+    "name": "Body-Ups",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "b76f4759-6aab-570a-816a-845f2f3990b3",
+    "name": "Bodyweight Biceps Curl",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "728de662-ec08-53fc-8833-186752feb60d",
+    "name": "Bodyweight lunge HD",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "14c357e9-f0bc-5cdc-a69b-bd22ccf90cdd",
+    "name": "Bodyweight Squat",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8,
+      10,
+      15
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "8fbaf3ce-1dae-5349-af7e-ff287f1b070d",
+    "name": "box jumps",
+    "category_id": 4,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "2b03c934-64bc-592c-9582-9a60b4c89a1d",
+    "name": "Box Squat",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8,
+      10,
+      15
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "3300d36e-8e21-5be8-bce8-13b412d7e703",
+    "name": "Braced Squat",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "4963ac26-6f2e-5024-a433-939ac6b891aa",
+    "name": "Bretzel stretch",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "44e4c729-56f2-5147-b7d8-81a8fefce5ca",
+    "name": "Bronco",
+    "category_id": 2,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "070631da-27a1-5fa9-b92e-c9d676110eae",
+    "name": "Bulgarian Split Squats Left",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "0f36e8ba-d7ab-5a97-874e-1262e4dc02cc",
+    "name": "Bulgarian Split Squats Right",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "22cf2738-170a-5ffb-9134-884d36a6cd37",
+    "name": "Bulgarian Squat with Dumbbells",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8,
+      10
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "651a9042-317e-5a9b-a9f7-c792cc2d4966",
+    "name": "Burpees",
+    "category_id": 4,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": []
+  },
+  {
+    "id": "cfa37171-af5d-5c86-8d1e-79f7bd8b5748",
+    "name": "BUS DRIVERS",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "7a272fe2-6d2e-565d-b7de-1231dcda8e90",
+    "name": "Butchers Block Stretch",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": [
+      8
+    ]
+  },
+  {
+    "id": "778bf962-cf14-55ec-9ad0-a8665d18e22c",
+    "name": "Butterfly",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "252753a1-12b4-54c5-982e-a37479075548",
+    "name": "Butterfly Narrow Grip",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "442bd8ec-d843-5809-9a3b-86b7891bb55b",
+    "name": "Butterfly Reverse",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "7572edd7-1117-5e26-894d-73de09b16f7d",
+    "name": "Butterfly Sit Up",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14,
+      6
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "1a4c89e5-4c44-5db6-97b1-6a4f22ae1623",
+    "name": "Cable Chest Press - Decline",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "69896406-98c9-5b09-8635-049bdc3bc6b1",
+    "name": "Cable Chest Press - Incline",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "17a2f098-f050-5148-bf2a-912992aab9f4",
+    "name": "Cable Concentration Curl",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1,
+      13
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "14c37c8c-8ce5-52ec-a44c-cbb005602114",
+    "name": "Cable Cross-over",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "b7de4287-271a-560a-8b17-833a5bb8134f",
+    "name": "Cable Curls",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "70419775-122e-5442-83ce-863131e0e307",
+    "name": "Cable External Rotation",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "4102e60c-4e80-5260-a823-1a6005e32a2b",
+    "name": "Cable Fly",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "e80e8b57-fa35-5773-90af-6b92409472f7",
+    "name": "Cable Fly Lower Chest",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "680e1a32-c046-53ce-8883-0c1477e23a51",
+    "name": "Cable Fly Middle Chest",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "72d37c2f-39a4-5d54-a9ad-0a85815bb770",
+    "name": "Cable Fly Upper Chest",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "713e27c6-3a8b-5ce1-b3db-82435a4e319a",
+    "name": "Cable Front Raise with a small bar",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "2ae17bd0-0b81-539c-8ab2-5efae6df5842",
+    "name": "Cable Glute Kickback",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "25dfae7c-3e6d-5268-a491-9b43abf7a5e0",
+    "name": "Cable High Pull",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "8686cd55-9cc9-514e-b8c4-e7e3b2041532",
+    "name": "Cable Lateral Raise",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": [
+      9
+    ]
+  },
+  {
+    "id": "43cd1999-276b-57c5-84c3-da581be54b14",
+    "name": "Cable Lateral Raises (Single Arm)",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "fcf5bec2-c86e-5c36-a499-1bef9a773ac6",
+    "name": "Cable Press Around",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      4,
+      5
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "30e14dc2-d30c-5c36-9eb3-cbc1a16ccabb",
+    "name": "Cable pull through",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "2290c4ca-c016-5024-80b7-0917ee762561",
+    "name": "Cable Rear Delt Fly",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      9
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "766d7afb-fc10-5888-88f9-3a1d1998512a",
+    "name": "Cable Shrug-In",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      9
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "ab22e543-a652-58ab-a00a-65e590d8eb31",
+    "name": "Cable Tri Extension - External Rotation",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "3b3385b7-2e56-5ce4-abfe-4233a54c8d8c",
+    "name": "Cable Tri Extension - Internal Rotation",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "251537b5-4781-5eae-812e-0337db2c31a1",
+    "name": "Cable Tricep Kickback",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "d4a331af-05b7-5e10-aaf5-2e79dd70b7d8",
+    "name": "Cable Triceps Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "c67a7134-5e24-5513-9d3d-1a6621855183",
+    "name": "Cable Woodchoppers",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "167cd7b3-a65f-5930-a5f1-110aafdc24f4",
+    "name": "Calf Press Using Leg Press Machine",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      7,
+      15
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "21717265-206c-5294-b9ea-7d5e17b58048",
+    "name": "Calf Raise using Hack Squat Machine",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      7,
+      15
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "2381b3e0-4ba5-56ee-8afa-f75a8bd0eff2",
+    "name": "Calf Raise with machine (seated)",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      7
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "24bf1ecf-5ff0-5c11-ba75-9977e69dedf6",
+    "name": "Calf Raises on Hackenschmitt Machine",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      7
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "5b1b3c2a-097a-5de6-95c2-306956e12663",
+    "name": "Calf raises, left leg",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      7
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "f10b8051-79cc-52a0-b2a5-6bed93d150a8",
+    "name": "Calf raises, one legged",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      7
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "aecf4b08-3a77-5622-9f63-f51bae3e5eec",
+    "name": "Calf raises, right leg",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      7
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "8002a103-9fc7-59e8-bc48-c2cc57a81a99",
+    "name": "Chest Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "9de4388a-d418-50b6-b1a7-4defefc15790",
+    "name": "Child's pose",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "739961b9-4f01-5c48-bcc2-0d132ebc4beb",
+    "name": "Chin tuck",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "fb113d68-cd75-5499-8424-d5cafa31a340",
+    "name": "Chin Up",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      6
+    ]
+  },
+  {
+    "id": "d880e825-2a61-528c-b114-7a690590e088",
+    "name": "Chin-ups",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": [
+      6
+    ]
+  },
+  {
+    "id": "728463f0-05d1-5a3c-99f7-a100c3297495",
+    "name": "Clap Push-UP",
+    "category_id": 4,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "49df0cc2-6fdf-5748-818e-e7252e901408",
+    "name": "Claps over the head",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "44665680-8393-5b15-b1be-6618ac8ce845",
+    "name": "Clean",
+    "category_id": 7,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8,
+      10
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "f02f1368-d747-5afe-b519-5b3cb77d3490",
+    "name": "Clean and Jerk OL",
+    "category_id": 7,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      11,
+      8,
+      10
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "f5f55da1-c35f-5926-b530-537511342142",
+    "name": "ClimbMill",
+    "category_id": 2,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "be6e6fee-f939-5316-9d8c-af0f4d243920",
+    "name": "Clockwise neck circles",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "0424b447-4c3e-5f4b-8ec6-47b9fb1cbeae",
+    "name": "Close-grip Lat Pull Down",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "20e65ebe-697f-5613-bcac-9fa4b85cf83b",
+    "name": "Close-grip Press-ups",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      13,
+      12,
+      4,
+      9
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "fac84506-d346-5afa-9f9f-00dc8f288904",
+    "name": "Cobra Stretch",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      6
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "b07861e6-9e8e-527a-8b49-64f13ca355be",
+    "name": "Commando Pull-ups",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      1,
+      12,
+      9
+    ],
+    "equipment_ids": [
+      6
+    ]
+  },
+  {
+    "id": "c1065540-26b1-524b-9230-081038efee87",
+    "name": "Concentration Curl",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "81e0e86c-eb94-52fd-8626-6e97050f1675",
+    "name": "Copenhagen Adduction Exercise",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8,
+      10
+    ],
+    "equipment_ids": [
+      8
+    ]
+  },
+  {
+    "id": "d2144934-3799-5329-84f4-def0104ead72",
+    "name": "Cossack squat",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8,
+      10
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "01a585f5-4aeb-5038-ac81-087e45d4625d",
+    "name": "Counterclockwise neck circles",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "097e5167-4475-526d-b47a-27c5c78d4451",
+    "name": "Cross-Bench Dumbbell Pullovers",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12,
+      4,
+      3
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "062199a2-2029-5deb-9ec2-0cba37653b92",
+    "name": "Cross-Body Cable Y-Raise",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      12,
+      9
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "fe32ece1-ec77-5729-b15d-a6818378cff2",
+    "name": "Crossbody Hamstring Stretch",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "66723454-503b-51de-b817-1a45f3e14500",
+    "name": "Crossbody Leg Swings",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "b36c5dff-e14d-5b6a-80ea-c123bd34214e",
+    "name": "Crunches",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14,
+      6
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "04c1514d-3bf8-5921-9182-275ff4a67579",
+    "name": "Crunches on Machine",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      6
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "e1956760-c6c7-5e38-a321-33313a5a6993",
+    "name": "Crunches With Cable",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      6
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "b026cb02-40fc-54f3-ab4f-cd273fd13045",
+    "name": "Crunches With Legs Up",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      6
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "aa825f56-dc8f-508f-8ea9-2dbae2540525",
+    "name": "Curl  - With Shoulder Elevated",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "d527bdef-bf2b-5ffa-ba5f-99166d4c3982",
+    "name": "Curl de biceps con agarre prono",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "21347bab-d347-58d5-9b05-8bca496d5044",
+    "name": "Curl with kettlebell two hands",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      10
+    ]
+  },
+  {
+    "id": "586e7de5-ba06-5060-a107-14494ad3b54d",
+    "name": "Cycling",
+    "category_id": 2,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14,
+      9
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "9ad54a12-df0c-547d-bc0d-e080ee489ecc",
+    "name": "Cycling cardio session",
+    "category_id": 2,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": []
+  },
+  {
+    "id": "825460e6-0429-5e0e-85fc-4c8d74c71b9d",
+    "name": "DB Cross Body Hammer Curls",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "0996b81b-8e8f-5de6-afb8-ba44e18945bc",
+    "name": "DB Skull Crushers",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "dfb766d0-1d24-53bd-98c2-fc662be88696",
+    "name": "DB UCV",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "c86f4f20-8ce2-5043-8859-fe6c02d12a19",
+    "name": "DB Underhand bench press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      8,
+      3
+    ]
+  },
+  {
+    "id": "e2f4ef65-b3cc-539f-817f-cd0e5925bf98",
+    "name": "DB Upper Chest Variation",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "e8fef219-00af-528e-a5bc-e3953944cb8d",
+    "name": "Deadbug",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": []
+  },
+  {
+    "id": "4b5a5088-a473-5669-8da4-027b33851e2c",
+    "name": "Deadhang",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": []
+  },
+  {
+    "id": "67e09474-3f88-5508-9e44-62282226a1a9",
+    "name": "Deadlifts",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "842fe654-fce2-5e5a-be79-df6a1e9ceb44",
+    "name": "Decline Bench Press Barbell",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "b35212f7-ef0c-559d-b959-978985b53a77",
+    "name": "Decline Bench Press Dumbbell",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "4fbd0ec0-da07-5492-bd6e-8341ca2ed901",
+    "name": "Decline Pushups",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "df90d2ba-0952-5a21-acaa-865a2738e63d",
+    "name": "Deep Breathing",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14,
+      6
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "835cff64-c2ed-5687-81a8-5820993299a3",
+    "name": "Deficit Deadlift",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11,
+      8
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "13bcb8db-57a1-5ab1-8ffe-a7b0700a349e",
+    "name": "Delt Stretch",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "cd6c7264-9538-5789-a1ff-f85370cd3881",
+    "name": "Devil's Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      8,
+      4
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "79f159f4-687f-5c4a-8e85-c9eb0036fab0",
+    "name": "Diagonal Shoulder Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      8
+    ]
+  },
+  {
+    "id": "72d5c86f-09eb-5118-8dfa-2bf41986db8f",
+    "name": "Diamond push ups",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "70fb9056-5957-53e9-83c2-5702e9f9d5e8",
+    "name": "Dips",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4,
+      5
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "64154393-e17b-508f-9630-3551d13edf3f",
+    "name": "Dips Between Two Benches",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": [
+      8
+    ]
+  },
+  {
+    "id": "2d804caa-4a5d-5e5e-aff3-b32fd6e5185b",
+    "name": "Doorway Pectoral Stretch",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "2486b26e-934a-5a1a-b6e3-f1803b9ca2a5",
+    "name": "Double Kettlebell Clean and Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      1,
+      13,
+      10,
+      9,
+      5
+    ],
+    "equipment_ids": [
+      10
+    ]
+  },
+  {
+    "id": "830dad88-00d3-5b62-bfa7-109e77513f20",
+    "name": "Double Kettlebell Front Squat",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8,
+      10
+    ],
+    "equipment_ids": [
+      10
+    ]
+  },
+  {
+    "id": "ecada9d3-1326-5d02-a382-191e67f62b82",
+    "name": "Double Leg Calf Raise",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      7,
+      15
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "20c38f04-be39-52f2-b155-732c41a7f121",
+    "name": "Drag Pushdown",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": [
+      2
+    ]
+  },
+  {
+    "id": "4f99d90c-006a-5ecd-af84-9002c69cdb4c",
+    "name": "Dragon squat",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "9cfec24e-cb92-5733-9d63-875914daecbb",
+    "name": "Dragon-flag",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14,
+      6
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "bc0be576-6e3c-510d-b2e4-17887f397aec",
+    "name": "Drop Curl",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "948de625-f2a6-5043-bbc9-88d08eea03f8",
+    "name": "Dumbbel Bradford press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "72841817-c85d-5eb3-b99b-47feb1e89ca5",
+    "name": "Dumbbell Bench Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "fd068a6f-4cd2-5c87-8a2d-a5a37665daae",
+    "name": "Dumbbell Bent Over Face Pull",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      12
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "73b8e77a-5c06-5416-926c-2c124a3d1458",
+    "name": "Dumbbell Bent Over Row",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      1,
+      12,
+      3,
+      9,
+      5
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "962aedae-93b6-5782-8a5c-29f812283e5d",
+    "name": "Dumbbell bicep curl to press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "d5833ad0-673c-57ef-80d7-11cfa2c4229b",
+    "name": "Dumbbell Cheat Curl",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "7f10db0f-5e61-594f-8e1f-d1b5102eb49c",
+    "name": "Dumbbell Chest Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "846712da-110c-5dd6-af47-24a4b72e8d7e",
+    "name": "Dumbbell close grip bench press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4,
+      5
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "e46eab1a-6b42-5507-8793-0cffaa23771b",
+    "name": "Dumbbell Concentration Curl",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      13
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "7d8488bd-e572-535d-ab29-9d05d62bdbb2",
+    "name": "Dumbbell Crunches",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      6
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "882a26dd-4b04-54b0-8866-76da48efa128",
+    "name": "Dumbbell Deadlift",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11,
+      8
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "25c03f5b-2f14-5b94-901f-6a9fb0e34009",
+    "name": "Dumbbell Decline Bench Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      3,
+      9
+    ]
+  },
+  {
+    "id": "6139b376-391d-5230-8a11-2c3573ab60f1",
+    "name": "Dumbbell Donkey Kick",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11,
+      8
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "054be238-3946-5f43-b452-dc02729e3782",
+    "name": "Dumbbell drag curls",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "e987bbc3-496a-5920-94bd-dce90819f1e1",
+    "name": "Dumbbell farmer's carrie",
+    "category_id": 6,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "32d73f62-85f8-5400-aad5-52832e0f6047",
+    "name": "Dumbbell Floor Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "e41f1220-d26b-54c1-ad32-6c90b6eabeb0",
+    "name": "Dumbbell Frog Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "9fbfa1fe-b22d-5ee9-a591-bc444b21f475",
+    "name": "Dumbbell Front Squat",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8,
+      10
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "1f95711d-6c57-595b-bbf6-4faf2be2e598",
+    "name": "Dumbbell Goblet Squat",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "6bd5fb2a-181f-5e9d-9279-bfd6e291e121",
+    "name": "Dumbbell Hang Power Cleans",
+    "category_id": 7,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "ce8c475f-bc9a-5ba7-9549-c4b7cbe77649",
+    "name": "Dumbbell Hex Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "b3f6bb20-4085-5877-937c-0da7a29378b4",
+    "name": "Dumbbell Hip Thrust",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8
+    ],
+    "equipment_ids": [
+      8,
+      3
+    ]
+  },
+  {
+    "id": "d6dd30ca-06c5-5e0c-b109-42e7ac1b6b58",
+    "name": "Dumbbell Incline Curl",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "9a2bb046-9f7a-5af2-b01d-b458b5d55f4f",
+    "name": "Dumbbell Incline Fly",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      3,
+      9
+    ]
+  },
+  {
+    "id": "ce806fff-53f9-50d2-b8b7-aa5d874898ff",
+    "name": "Dumbbell Lunges Standing",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "13a568a7-a96e-5a29-bc14-b230036bc223",
+    "name": "Dumbbell Lunges Walking",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "9e78ac41-8a8f-5577-9b4f-1beb6c2db500",
+    "name": "Dumbbell Pullover",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "d60437d9-11a7-5215-9896-a312dec401a6",
+    "name": "Dumbbell Push-up",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "caf77577-9fac-59d7-b369-59dbc4486693",
+    "name": "Dumbbell rear delt row",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      13,
+      9
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "a8ab5ff4-d673-5823-934f-6b0f9f37fbfe",
+    "name": "Dumbbell Rear Lunge",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8,
+      10
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "d0fe10bd-6f9a-54a1-a097-37a2e8f28f17",
+    "name": "Dumbbell Romanian Deadlift",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11,
+      8
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "804cc5f4-58ec-54f1-b055-3debb4308410",
+    "name": "Dumbbell Romanian Deadlifts",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "10ec6a38-66fb-59e1-98d9-1f1e8fe8778a",
+    "name": "Dumbbell Scaption",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      9
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "d3c8253f-bb25-5271-b98d-1422efcb8f0e",
+    "name": "Dumbbell Shoulder Rotations",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "88662421-f0e9-5de2-a1d0-a935f5964e22",
+    "name": "Dumbbell Shrug",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "473ff80c-f0f0-5ef6-ab5f-c0def02fa4bb",
+    "name": "Dumbbell Side Bend",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "f20a790a-63c4-5f20-a37d-70a3607f4a3b",
+    "name": "Dumbbell Side Squat",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8,
+      10
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "cf24df46-7e43-59e1-8a1e-59395f35cd4f",
+    "name": "Dumbbell Single-leg Hip Thrust",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8
+    ],
+    "equipment_ids": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "e1b5d49f-fe1e-5c64-8568-4a4d04a1761d",
+    "name": "Dumbbell Split Squat",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "daf5324c-a93f-5eaa-b4d3-34e071054da6",
+    "name": "Dumbbell sumo deadlift",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11,
+      8
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "5dfa1f2b-7e02-5d86-84a0-0e9aadda77f0",
+    "name": "Dumbbell Thruster",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11,
+      8,
+      10
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "5a8eaaf7-a14d-5535-bbfb-610d6d2e2da6",
+    "name": "Dumbbell Triceps Extension",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "8d046ad4-63b3-5b2f-be99-a578362131d2",
+    "name": "Dumbbell Underhand Dead Row",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "f274041a-4cd3-572d-b08b-5ddc05599eb6",
+    "name": "Dumbbell upright-row",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      1,
+      3
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "30842efe-a0d5-573b-9044-0515321e12bf",
+    "name": "Dumbbell wide bicep curls",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "cc0a9e78-618d-57e6-815e-440fc9ab7174",
+    "name": "Dumbbells on Scott Machine",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "63965e8a-54a6-59e9-a06a-e2b1ea334666",
+    "name": "Dynamic Planche",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      6
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "5a923c68-8fb9-5f92-8672-6f4fea34c5c2",
+    "name": "Dynamic side hold",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14
+    ],
+    "equipment_ids": [
+      10
+    ]
+  },
+  {
+    "id": "5993cbcd-3cce-5efd-ada5-1cf6a4b9b898",
+    "name": "Elbows Tucked DB Bench Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": [
+      8,
+      3
+    ]
+  },
+  {
+    "id": "07eb00a7-ce69-5c05-a090-f91af76816ff",
+    "name": "Elephant Walks",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "e32c37c0-2c8a-5a97-a847-09c34bda1640",
+    "name": "Elevated prayer stretch",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": [
+      8
+    ]
+  },
+  {
+    "id": "268b37d0-69f8-5387-8264-13d05d366bb1",
+    "name": "Elliptical",
+    "category_id": 2,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8,
+      10,
+      9
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "d92fa25f-f152-52a8-91ed-984bfc76bc16",
+    "name": "Exercise Band Dorsiflexion",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      15
+    ],
+    "equipment_ids": [
+      7,
+      11
+    ]
+  },
+  {
+    "id": "21f8e287-ac9e-5118-9390-5b67b61d9078",
+    "name": "Exercise Band Plantarflexion",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      7
+    ],
+    "equipment_ids": [
+      7,
+      11
+    ]
+  },
+  {
+    "id": "a1dd5189-43ac-556e-9beb-3d264d513532",
+    "name": "EZ-Bar Skullcrusher - NB",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": [
+      2
+    ]
+  },
+  {
+    "id": "6763c68a-c1a7-5578-8083-8a7c928d990d",
+    "name": "Face pulls with yellow/green band",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": [
+      11
+    ]
+  },
+  {
+    "id": "e72e9715-b4ec-5bdc-968d-03f159a2e79f",
+    "name": "Facepull",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      9
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "06d4aa6f-98aa-5840-a0c9-634ece09ee36",
+    "name": "Finger Pushup",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "4ed8694b-3693-56f1-b6d6-f8a707cb9ec8",
+    "name": "Fingerboard 20 mm edge",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": []
+  },
+  {
+    "id": "7c83ee7d-e588-5883-a556-2b487c450b75",
+    "name": "Flat Machine Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      8
+    ]
+  },
+  {
+    "id": "e086e350-ee99-51f7-8fe0-2109b02f57aa",
+    "name": "Floor dips",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "40a42337-ad69-5ad3-8d39-b82ee9cc5bd5",
+    "name": "Floor dumbbell bench press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "c9ba863e-ecf6-5187-a310-01be130d3502",
+    "name": "Floor Skull Crusher",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": [
+      2
+    ]
+  },
+  {
+    "id": "f2e2a07f-fbf9-5bd7-9827-7ae82d526adc",
+    "name": "Flutter Kicks",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14,
+      6
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "fbe30438-f20e-5c47-9cfa-9b6155d42159",
+    "name": "Fly With Cable",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "8692ddec-ea9a-5e07-9d19-e99bc1aceddf",
+    "name": "Fly With Dumbbells",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "37b58944-94d4-59b2-94ae-b9c51acc82dd",
+    "name": "Fly With Dumbbells, Decline Bench",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "17fb390d-d375-51b4-940b-8e6cef68c867",
+    "name": "Forearm Curls (underhand grip)",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "7acfeec2-f127-53fe-a3e1-41ded314da11",
+    "name": "Forward arm circles",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "444933b8-1e64-528d-a15e-ca8e3fa2d1ce",
+    "name": "Forward shoulder rotation",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "e640a9fa-3365-585c-86fc-4b33743a1290",
+    "name": "Frog stand",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      1,
+      13,
+      6
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "7d34cab8-4218-587e-ad68-435a1a22db88",
+    "name": "Front Lever",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12,
+      6
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "3f1419fa-2fdb-577a-bcb7-3c681c871ea9",
+    "name": "Front lever pull-up",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1,
+      12,
+      6
+    ],
+    "equipment_ids": [
+      6
+    ]
+  },
+  {
+    "id": "4086e65f-d65d-5c1b-a722-d6eabf856b29",
+    "name": "Front lever tuck",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      1,
+      12
+    ],
+    "equipment_ids": [
+      6
+    ]
+  },
+  {
+    "id": "b5eb2cc8-627f-5809-be04-224139c9c0e5",
+    "name": "Front neck stretch",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "d54bd3eb-90dc-54bd-8ced-08ae6415909e",
+    "name": "Front Plank",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      6
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "5a8db7eb-fa78-50c7-8e22-04a08c3f03e6",
+    "name": "Front Plate Raise",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "deb87e75-73a7-5e30-b69b-f7bd126a54c3",
+    "name": "Front Pull narrow",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "a6b44d8d-b956-5c3b-9648-d8d0f87a932b",
+    "name": "Front pull wide",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "3fe12b20-6f0d-554a-a52d-593cef15ecea",
+    "name": "Front Raise (Cable)",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "7a8147b7-ceca-525d-8618-752728d959d7",
+    "name": "Front Raises",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "20f00c62-bb4a-5636-bb5b-581237b80d72",
+    "name": "Front Raises with Plates",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      9
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "5abd3ca2-5669-5225-b9ba-d2e31d7bad7a",
+    "name": "Front Squats",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "f0870f0f-8d43-5737-9613-c360cc453c5f",
+    "name": "Front Wood Chop",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": []
+  },
+  {
+    "id": "54eab5ba-ff71-5f6a-bf84-639cf0916448",
+    "name": "Full Sit Outs",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8,
+      14,
+      6
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "371101a1-d8a0-51ca-b0ab-ae2bae8d5e91",
+    "name": "Glute Bridge",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "4f306d8b-8c67-5836-8326-075e672dd008",
+    "name": "Glute Bridge Single-Arm Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "eab4e170-808c-52ee-a21f-c470bf9fb562",
+    "name": "Glute Drive",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "0da82e3c-a2ee-5af0-ad2a-b9f9bde4b58c",
+    "name": "Glute Kickback (Machine)",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "24804979-eadc-5d2a-b086-08a265b6c1c9",
+    "name": "Good Morning",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "517e169f-6028-5fb5-893a-c0afee1934d3",
+    "name": "Good Mornings",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "4afec06e-8631-56f2-be5e-34ca1e57facc",
+    "name": "Guided Meditation",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "4c659bde-84ea-5e4a-ba11-79f13cef9aa3",
+    "name": "Hack Squats",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "3f576339-8be8-5ff1-bad8-059323e41389",
+    "name": "Hammercurls",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "3b059ccb-0741-547e-87e1-a9969e2aad0b",
+    "name": "Hammercurls on Cable",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "966f7f1a-5483-57c7-80da-65918d183523",
+    "name": "Hamstring Chokes",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "de330055-1828-54e2-9f58-79c1b240af0d",
+    "name": "Hamstring Kicks",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "0fdd77ae-02b9-5c98-8f5e-a689f1d8d1cb",
+    "name": "Hand Grip",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": []
+  },
+  {
+    "id": "ee50a185-d6dc-5e49-aa0b-9d070da4f183",
+    "name": "Handstand",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "373396a4-1f91-55f9-9f66-b4451df4d38c",
+    "name": "Handstand Push Up",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      5
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "4d366372-a8ff-52fb-af24-e9e3ada06579",
+    "name": "Handstand Pushup",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      9,
+      5
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "df0784eb-f532-52b7-9f34-4ef08752c772",
+    "name": "Hanging Leg Raises",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      6
+    ],
+    "equipment_ids": [
+      6
+    ]
+  },
+  {
+    "id": "9fd805fe-4b1a-5f26-9f52-f10a42d21938",
+    "name": "Head tilts",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "51af5140-e1ee-5338-bbb3-afb048e686dd",
+    "name": "Head turns",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "29aa3d8e-dfbc-52f0-aabb-81e8d9bc4f17",
+    "name": "Heel Touches",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "70fcac6b-387b-51fb-9da3-ba899f58880f",
+    "name": "Helms Row",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "f38a519b-2633-509b-b116-6a0d2aa95b6d",
+    "name": "Hercules Pillars",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1,
+      13,
+      5
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "baa7f043-1f02-5601-84c8-0c8e5a18bbd6",
+    "name": "High Knee Jumps",
+    "category_id": 4,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11,
+      7,
+      10,
+      15
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "1b3b91cc-2a4c-5b48-ae8a-d2c0e76dc656",
+    "name": "High Knee Skips HD",
+    "category_id": 2,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14,
+      6
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "8e95729a-1642-5082-ac10-ee42d7ec258a",
+    "name": "High Knees",
+    "category_id": 2,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "ca652a49-3afd-5398-af54-6e1bfecd518a",
+    "name": "High plank",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "9dd99fad-89b0-564a-a936-32d57cb61175",
+    "name": "High Pulley Row",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14,
+      3,
+      5
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "f45c8d31-9e57-5441-8cc4-eca419160dab",
+    "name": "High Row",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "3039a7d3-8ee4-51dd-b2f8-572072858a87",
+    "name": "High-Cable Cross Tricep Extention - NB",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "8615c5f3-4d8f-5163-9400-d6d63bc17cae",
+    "name": "High-Incline Smith Machine Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      4,
+      5
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "989570ad-3a18-53ce-875a-e34dbcc24303",
+    "name": "Hindu Pushups",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      4
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "b18bea69-fa74-5fa7-a99c-53ec12ed30eb",
+    "name": "Hindu Squats",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "a2d5d2ee-950f-59b4-a437-725db8bee5a5",
+    "name": "Hip hinge",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11,
+      8
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "264f84bd-8968-51b8-ad92-6b63d00aa6cc",
+    "name": "Hip Raise, Lying",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "b01955fd-f6d8-5889-83d4-3ec740ce6dc1",
+    "name": "Hip Thrust",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8
+    ],
+    "equipment_ids": [
+      1,
+      8
+    ]
+  },
+  {
+    "id": "0c3d334a-37b0-5caf-9935-834cda0c9774",
+    "name": "Hollow Hold",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14,
+      6
+    ],
+    "equipment_ids": [
+      4,
+      7
+    ]
+  },
+  {
+    "id": "8f5c66bf-6eeb-5686-9c49-d8f6361c2137",
+    "name": "Horizontal Shoulder Flexion Stretch",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "90ba586e-b8a7-5de8-ae54-3dce901610ed",
+    "name": "Horizontal traction isometry",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12,
+      4
+    ],
+    "equipment_ids": [
+      6
+    ]
+  },
+  {
+    "id": "63c145e5-978f-5c11-a69f-2f4f0da86276",
+    "name": "Hyper Y W Combo",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "e8f06c91-bc24-58de-865d-052e9f105359",
+    "name": "Hyperextensions",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      9
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "c4d4af4c-b20a-515c-aec2-08b957e3c35a",
+    "name": "Ice Scream maker",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "979a3d43-06ba-5b95-9676-76b151c906e4",
+    "name": "Incline Bench Lat Pulldown",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "c0226094-1989-5548-8f5c-48178dca40fb",
+    "name": "Incline Bench Press - Barbell",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      1,
+      9
+    ]
+  },
+  {
+    "id": "3102d52a-a588-52fa-aab3-4e8d7db9b261",
+    "name": "Incline Bench Press - Dumbbell",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      3,
+      9
+    ]
+  },
+  {
+    "id": "489d1dff-81b2-59bd-bb03-e2890928b043",
+    "name": "Incline Bench Press - MP",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "d2260d5e-00f0-5cbe-8ceb-00e218dd5e01",
+    "name": "Incline Bench Reverse Fly",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      9
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "48a31daf-d9b4-5c15-beb3-0e660f4516cd",
+    "name": "Incline Chest Press DB",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "09292e98-0b08-5590-9f16-9d1c72d3f2b2",
+    "name": "Incline Chest-Supported Dumbbell Row",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1,
+      12,
+      9
+    ],
+    "equipment_ids": [
+      8,
+      3
+    ]
+  },
+  {
+    "id": "c2c82945-ebc1-58e3-850a-4fbfe4a1aebe",
+    "name": "Incline Close Grip Barbell Bench Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "d34647ae-1380-5f6a-8822-fff59066c8c6",
+    "name": "Incline Crunches",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      6
+    ],
+    "equipment_ids": [
+      9
+    ]
+  },
+  {
+    "id": "20d8e4c7-bea3-55f0-a1ee-56ff8febe9a6",
+    "name": "Incline Dumbbell Bench Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "242115f6-d436-5c0e-98a8-e01d32d84c2b",
+    "name": "Incline Dumbbell Fly",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      3,
+      9
+    ]
+  },
+  {
+    "id": "33e8c033-9954-5af8-85e0-5055cd77447b",
+    "name": "Incline Dumbbell Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "77651c43-eb90-5399-8cb6-eab3e0bbc9b6",
+    "name": "Incline Dumbbell Row",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": [
+      3,
+      9
+    ]
+  },
+  {
+    "id": "fcdc00a7-b7c1-52fa-b20f-4a5005459faf",
+    "name": "Incline OHP DB",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "11dee5ff-a19f-5ec2-805a-1a579493d7c9",
+    "name": "Incline Plank With Alternate Floor Touch",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      6
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "569137c7-21e0-5bbd-8def-9457739184e1",
+    "name": "Incline Push up",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "e4f03234-cd96-5c44-b89a-35a59136a3cb",
+    "name": "Incline Shoulder Press Up",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      4
+    ],
+    "equipment_ids": [
+      8
+    ]
+  },
+  {
+    "id": "5dcdb3b6-44c7-5c0f-8213-a440f03055f7",
+    "name": "Incline Skull Crush",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "479eff59-ac8c-537f-a3f6-e788e6ae529c",
+    "name": "Incline Smith Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      9
+    ]
+  },
+  {
+    "id": "4a9eaf39-d080-5a87-af09-b2fd1431adc1",
+    "name": "Incline Static Hold",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "4704a7c7-658e-540d-9d90-d799c60a29f0",
+    "name": "Incline Unilateral Cable Row",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": [
+      9
+    ]
+  },
+  {
+    "id": "d3da65aa-8a55-59f9-8fb0-97432f018681",
+    "name": "Inverted Bodyweight Row",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      6
+    ],
+    "equipment_ids": [
+      10
+    ]
+  },
+  {
+    "id": "f59343b7-117b-56b3-8de5-ab4aefebbd36",
+    "name": "Inverted Rows",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1,
+      12
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "67d32620-23ad-51d0-9620-1593ff152605",
+    "name": "Isometria trazioni impugnatura inversa",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": [
+      6
+    ]
+  },
+  {
+    "id": "51ebe307-2f3c-5a1d-99cd-e2d3bd1b2152",
+    "name": "Isometric Squat to Failure",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8,
+      10
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "08816a51-0ea8-5d7f-97c5-7236e96e49ab",
+    "name": "Isometric Wipers",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "0be86472-b14e-5dff-a18d-c6956a186442",
+    "name": "Jerk OL",
+    "category_id": 7,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "810eba05-0cd0-5332-92c5-89f6cf9aeaca",
+    "name": "JM Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "057ec63a-e8a2-5c44-a2f7-32270fcc84e9",
+    "name": "Jogging",
+    "category_id": 2,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": []
+  },
+  {
+    "id": "1ad1ef4e-d802-5284-8d4d-a7a66348f0af",
+    "name": "Jump rope: basic jumps",
+    "category_id": 2,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "ff7b9016-79d6-5016-aab1-36de66830121",
+    "name": "Jumping Jacks",
+    "category_id": 4,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "910def7c-2c92-5ebd-b99e-bc48778e67d0",
+    "name": "Kettlebell deadlifts",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11,
+      8
+    ],
+    "equipment_ids": [
+      10
+    ]
+  },
+  {
+    "id": "f2e89594-5ab7-5a6c-a09d-6e68442d320a",
+    "name": "Kettlebell One Legged Deadlift",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8
+    ],
+    "equipment_ids": [
+      3,
+      10
+    ]
+  },
+  {
+    "id": "61ae6f0b-5e0b-5539-a93d-445872ee2f52",
+    "name": "Kettlebell Sumo Deadlift",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11,
+      8,
+      10
+    ],
+    "equipment_ids": [
+      10
+    ]
+  },
+  {
+    "id": "b53ddd9d-56bb-5970-823c-289ec3a4ad0d",
+    "name": "Kettlebell Swing",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      8
+    ],
+    "equipment_ids": [
+      10
+    ]
+  },
+  {
+    "id": "a8d37ffc-2724-5501-ad64-ac41ab9e69ef",
+    "name": "Kettlebell Swings",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8
+    ],
+    "equipment_ids": [
+      10
+    ]
+  },
+  {
+    "id": "2388ae11-fe4c-5f6e-a7bf-c8bb0a2773ab",
+    "name": "Kickstand RDL",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "fad9ae7f-afbd-5de2-b6f3-ec4c787428c9",
+    "name": "knee push-ups",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      4
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "019e8865-b3d1-5e46-a415-a56ccc9df7b0",
+    "name": "Knee Raises",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      6
+    ],
+    "equipment_ids": [
+      6
+    ]
+  },
+  {
+    "id": "cb20b588-e49a-507e-a6f9-fa2fd9999e61",
+    "name": "Knee to Chest Stretch",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "ca8e2786-da03-5144-8aec-f79d33bb8f1b",
+    "name": "Kneeling kickbacks",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "a10b7fdc-137c-54b5-ad61-da857a66d75a",
+    "name": "Kong Curl",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "a94d9e8a-7954-5a6f-992a-3cdb9bb03b68",
+    "name": "Kreis Press DB",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "65fd4e74-bd69-50d0-b3ed-49e37d46737c",
+    "name": "Kroc Row",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12,
+      9
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "b9b1dd3c-2f2b-5d35-b4a0-6adc31292adb",
+    "name": "L Hold",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": []
+  },
+  {
+    "id": "d8fe459a-9999-5b2c-b01c-878a2a3d47f4",
+    "name": "L-Sit Pull-ups",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "23d5d073-6af8-510a-a22e-4e729b3769f4",
+    "name": "Landmine press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "c554ced4-bf77-5799-8975-db15ccb032f5",
+    "name": "Larsen Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "255dff18-77e8-5f95-b444-6c7f361250e7",
+    "name": "Lat Pull DB",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "028b0777-35fa-524c-86f5-5425fe6585ba",
+    "name": "Lat Pull Down (close grip)",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": []
+  },
+  {
+    "id": "88ba4f40-4003-5917-9da1-1020b20dd6d0",
+    "name": "Lat Pull Down (Leaning Back)",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "46efcea9-4d30-5ac3-9357-051fdfd8498a",
+    "name": "Lat Pull Down (Straight Back)",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "7d22070a-b18e-5cc7-b892-9ddb18274c9c",
+    "name": "Lat Pulldown - Cross Body Single Arm",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "3e8e770b-9d42-5b6d-bcf1-ed1680624787",
+    "name": "Lat Pulldown (Wide Grip)",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "2f0dde7d-0afd-5437-975a-bf755ebd2bb8",
+    "name": "Lat Pulldown Close Grip",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "5f8ed305-7e85-571b-896b-c4a886bed48a",
+    "name": "Lat Pulldown Close Supine",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "d69b90f3-355d-5383-adc8-5f33db025be9",
+    "name": "Lat Pulldown Wide",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "6c8e24ab-c352-51cc-b023-ce860da68138",
+    "name": "Lat Pulldown Wide Supine",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "32d84ea1-317d-5818-9e3f-1da77b477c46",
+    "name": "Lateral Push Off",
+    "category_id": 4,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      7
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "5d66bcbf-f22f-5328-82cf-80eb91c984da",
+    "name": "Lateral Raises",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "0932d326-a352-50b2-84b1-831407d94d0e",
+    "name": "Lateral Rows on Cable, One Armed",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "fcec413f-28cf-54b1-99a6-4a2cbc299c62",
+    "name": "Lateral Walk",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "394e5379-e4e7-52b1-a65e-cecfba4e1b0c",
+    "name": "Lateral-to-Front Raises",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      9
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "32789904-0eab-5ca9-be51-06c0d0ef44c4",
+    "name": "Left levator scapulae stretch",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "4192a861-98a2-5e91-a177-c16b70ed0bf6",
+    "name": "Left neck stretch",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "2acf3a41-57ed-528b-b641-7a9bce41cb6a",
+    "name": "Leg and Hip Stretch",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11,
+      8,
+      10
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "fa4de4b0-2c0c-5868-bf2c-0e4b7a08f84f",
+    "name": "Leg Curl",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11,
+      8
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "fb47e8d5-797e-5825-8a6e-1691c97b4797",
+    "name": "Leg curl with elastic",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      7
+    ],
+    "equipment_ids": [
+      11
+    ]
+  },
+  {
+    "id": "c48ea980-e43a-5a94-9be6-48bd28983b66",
+    "name": "Leg Curls (laying)",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "98d3b97b-da67-575a-aaee-f8ca8fe554a9",
+    "name": "Leg Curls (sitting)",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "e5439dbe-5d56-5092-8fe4-0cd798198e97",
+    "name": "Leg Curls (standing)",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "4ea1ef3d-8c4b-5520-b734-91abeb30ed62",
+    "name": "Leg Extension",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "afa98cf0-e417-589b-a022-11008d79c552",
+    "name": "Leg Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11,
+      7,
+      8,
+      10
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "20121f20-a87a-537d-bfe9-f03f2bd06687",
+    "name": "Leg Press on Hackenschmidt Machine",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "6ca80c36-f1cc-5b71-ac5f-e935f2aef87d",
+    "name": "Leg Press Toe Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      7
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "74ebc880-cb65-5c2d-a0d3-2557b5cd1ea9",
+    "name": "Leg Presses (narrow)",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "6faccdf9-129e-5ba6-b34c-13dd0b3592fd",
+    "name": "Leg Presses (wide)",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "d414df21-0f25-549e-b450-fd9ce1e90619",
+    "name": "Leg Raise",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14,
+      6
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "a48c3a26-4b2d-53e5-8d6a-f8444e42c599",
+    "name": "Leg raises pull up bar",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      6
+    ],
+    "equipment_ids": [
+      6
+    ]
+  },
+  {
+    "id": "2427a4b9-146c-5c45-950b-3f33ce46ba66",
+    "name": "Leg Raises, Lying",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      6
+    ],
+    "equipment_ids": [
+      4
+    ]
+  },
+  {
+    "id": "251ca178-a6bd-5f90-a376-b19e89798c1a",
+    "name": "Leg Raises, Standing",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      6
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "729320be-749a-5987-9904-121072824e3a",
+    "name": "Leg Swings (Front–Back)",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "20e0cd20-9007-5ace-bc6a-bf6deb086120",
+    "name": "Leverage Machine Chest Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "35bb0074-7788-57c7-a54c-adcbffb4e55c",
+    "name": "Leverage Machine Iso Row",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "07649f2a-1193-58d3-a1ed-ebcf86ad0539",
+    "name": "Levitation Crunch",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      6
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "02d0798d-d588-5932-a3c4-593e6860ec25",
+    "name": "Long-Pulley (low Row)",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "42fd1313-117b-53fe-8139-bd0356a09094",
+    "name": "Long-Pulley, Narrow",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "84d623d9-082d-5c93-8524-e29986725cb5",
+    "name": "Low Box Squat - Wide Stance",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8,
+      10
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "c6d6a6ab-b94b-5680-bcdf-0d7439f91764",
+    "name": "Low Pulley Cable Fly",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "dd6a9e22-6ae5-5c0b-9199-6f911f1544b7",
+    "name": "Low-Cable Cross-Over - NB",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "05ffcb3d-e465-5a11-a7b4-339188886d18",
+    "name": "Lower Back Extensions",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": []
+  },
+  {
+    "id": "e004bea8-6c6d-53f5-a590-c40b66b40225",
+    "name": "Lunges",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "ca172a24-e5af-5042-a930-6720e69a29c5",
+    "name": "lying bicep curl",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      8,
+      3
+    ]
+  },
+  {
+    "id": "4413fd4f-7e3d-5871-b5c2-7c2891912fe9",
+    "name": "Lying Dumbbell Curls",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      8,
+      3
+    ]
+  },
+  {
+    "id": "face32b2-6c31-50c5-92f6-86eac900a601",
+    "name": "LYING DUMBBELL ROW SS SEATED SHRUG",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "79eb1d5f-8a1f-5be0-9e59-efe1c25157ed",
+    "name": "Lying Leg Raise",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      6
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "fb0c94a4-01ca-5935-80d3-c7740116b043",
+    "name": "Lying Rotator Cuff Exercise",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "841354b4-9890-5f58-9b5b-5ca44823bdb8",
+    "name": "Lying Triceps Extensions",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "887d14b3-476c-58d7-98b2-0ca57c9740c4",
+    "name": "Lying Triceps Kickback",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": [
+      3,
+      9
+    ]
+  },
+  {
+    "id": "ef925c1b-017e-5ff2-af4f-95ede7b0a9ec",
+    "name": "Machine chest fly",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "6f972970-46ec-528d-b175-d572c9fb1975",
+    "name": "Machine Chest Press Exercise",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      4
+    ]
+  },
+  {
+    "id": "e7d39d45-fc27-552f-ae04-180ec23fcb43",
+    "name": "Machine Crunch",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14,
+      6
+    ],
+    "equipment_ids": [
+      8
+    ]
+  },
+  {
+    "id": "945b618c-5d7b-50cd-93e4-2ce2fb782ade",
+    "name": "Machine Glute Kickback",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "36ac6c30-366e-5aa1-9ee7-fcc5eaacb05b",
+    "name": "Machine Hip Abduction",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "23b98f08-5a80-5c0d-8b54-c8194df8b593",
+    "name": "Machine lateral wise",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": [
+      4
+    ]
+  },
+  {
+    "id": "e2dc63d7-17eb-5578-996e-c918a2648420",
+    "name": "Machine Row Narrow Grip",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": []
+  },
+  {
+    "id": "c7794839-af2d-5e43-a261-970538ab73e7",
+    "name": "Machine Row Narrow Supine",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": []
+  },
+  {
+    "id": "9565fe27-1a19-536c-8a67-a43f89ac9c86",
+    "name": "Machine Side Lateral Raises",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "c60b43a6-955f-549f-b720-ad45b6e60fb3",
+    "name": "March or jog in place",
+    "category_id": 2,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11,
+      7,
+      8,
+      10
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "639e3b46-9201-54fe-8e35-43774f2d12f8",
+    "name": "Meadows Row",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12,
+      9
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "07847ba6-5a18-5f42-b447-93ddc103bb35",
+    "name": "Medicine ball booklet crunch",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      6
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "dcca5943-55a7-5f4c-ac4f-a193c71a73b3",
+    "name": "Medicine ball twist",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14,
+      6
+    ],
+    "equipment_ids": [
+      5
+    ]
+  },
+  {
+    "id": "5bb19b1a-3d59-5704-a5eb-316c9353ebed",
+    "name": "Military Press mit SZ-Bar",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      2
+    ]
+  },
+  {
+    "id": "03ebf379-cf37-5cad-b8a8-96917c730598",
+    "name": "Modified pulldown",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": [
+      9
+    ]
+  },
+  {
+    "id": "3d885c3c-5c11-5cde-b157-970a515cffff",
+    "name": "Mountain climbers",
+    "category_id": 2,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "1295731e-12c2-5610-ad4e-b5fd04dbb48d",
+    "name": "Muscle up",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1,
+      11
+    ],
+    "equipment_ids": [
+      6
+    ]
+  },
+  {
+    "id": "aff04894-709a-5132-a2cc-b588860a51c4",
+    "name": "Neck Extension",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      2
+    ]
+  },
+  {
+    "id": "7df58226-e4a1-5460-a468-4558382b1a68",
+    "name": "Neck half circles",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "e2f26c1f-177f-543f-800c-e289227137d3",
+    "name": "Negative Crunches",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      6
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "6007891f-92ed-54a7-8594-dfb92f6f6c41",
+    "name": "Neutral Grip Chest Pulldown",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1,
+      12,
+      3
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "351921bd-5988-5da3-b347-fbc43f6ce921",
+    "name": "Neutral Grip Lat Pulldown",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "36a5a7b0-0023-5866-b219-956c3e05d9aa",
+    "name": "Neutral-grip pull-ups or TRX rows",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": [
+      6
+    ]
+  },
+  {
+    "id": "c9ae62b0-2f1f-5187-b940-59368ec7885d",
+    "name": "No Leg Drive Dumbbell Chest Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      8,
+      3
+    ]
+  },
+  {
+    "id": "118600a5-02f6-542e-b6d1-5304705acf97",
+    "name": "No push-up burpees",
+    "category_id": 4,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "67702b21-2257-5ec0-a782-6fa6bc5adbe9",
+    "name": "Nordic Curl",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "c79964da-f2cd-5708-99d0-1b049dc86a23",
+    "name": "Omni Cable Cross-over",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      2
+    ]
+  },
+  {
+    "id": "7fcaf185-2585-56b3-8565-cbbd3860bd1d",
+    "name": "One Arm Bent Row",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "7bf9bf51-6588-5595-b47b-07d32d1114bc",
+    "name": "One Arm Overhead Cable Tricep Extension",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": [
+      11
+    ]
+  },
+  {
+    "id": "55d7485d-e279-5b94-ac94-618ce48049b0",
+    "name": "One Arm Triceps Extensions on Cable",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "0f41d395-12a0-58dc-b990-208017047391",
+    "name": "One armed push-ups",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4,
+      5
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "f420956d-f2aa-50f6-81b5-9c796723e646",
+    "name": "One-Arm Heavy Row",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "1d526150-16f6-5789-93c9-58a7eac3c66e",
+    "name": "One-Handed Kettlebell Curls",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      10
+    ]
+  },
+  {
+    "id": "011ddad9-cdb4-580b-b1a7-26f82bf91197",
+    "name": "Overhand Cable Curl",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "332474d7-6228-5593-af9b-840140c1977c",
+    "name": "Overhead Cable Tricep Extension",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "72b02e85-b7a6-51cd-a7cc-5c0fbc9156b7",
+    "name": "Overhead Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "db044c2e-aceb-588d-87c5-13a89f2c2cf7",
+    "name": "Overhead Squat",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "52e84f15-c2e8-5b09-99d6-ec91a66b849a",
+    "name": "Overhead Triceps Extension",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      9
+    ],
+    "equipment_ids": [
+      2
+    ]
+  },
+  {
+    "id": "6a919028-557e-5aba-935b-12eb0847094e",
+    "name": "PALLOF PRESS",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      8,
+      14,
+      6,
+      3,
+      9
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "365f24c5-0389-5c4a-b15a-2666a366bd29",
+    "name": "Pause Bench",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      1,
+      8
+    ]
+  },
+  {
+    "id": "70ee0646-446f-5137-82b2-1d878a6d447d",
+    "name": "Pause Hack Squats",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "afcac1fd-d660-50ad-bc1f-3b1966f0295c",
+    "name": "Pendelay Rows",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12,
+      9
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "9be51aa8-0fe9-5120-a975-96fc8135c78a",
+    "name": "Pendular hack",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": []
+  },
+  {
+    "id": "798b9267-052b-52ea-80c9-994cb4d662e4",
+    "name": "Pendulum Squat",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "bce95ccc-e23c-560a-954c-48cf83670fa7",
+    "name": "Perpendicular Unilateral Landmine Row",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      9
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "18ccb58d-e447-51a5-8aae-32c04a426a9a",
+    "name": "Pike Push Ups",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "e356df9a-f5db-50c5-b575-a8e59605f460",
+    "name": "Pin Bench Press BB",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4,
+      5
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "761c8171-71c6-54e4-844f-e0de90e5860e",
+    "name": "Pin OHP",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      5
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "d0e33ef5-aff6-5f55-abc8-431e5733df59",
+    "name": "Pin Squat",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11,
+      8,
+      10
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "24c7d6ad-c854-5fbf-ab16-8b0ea1b44fbc",
+    "name": "Pistol Squat",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11,
+      8
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "2a30c236-55f4-5366-92c6-416db4f04cef",
+    "name": "Pistol squats right",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "df52adf5-bf52-5859-ac28-a7f9fc9448e8",
+    "name": "Planche de cote dynamique",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "e5a37623-134d-53cb-9517-dc644c38504c",
+    "name": "Plank",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14,
+      4,
+      10,
+      6,
+      9
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "ae2b9014-8cce-52a9-a529-9625b8fb474f",
+    "name": "Plank Jacks",
+    "category_id": 2,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8,
+      14,
+      6
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "5207fc59-f50d-5e20-a69e-ce57bf574f40",
+    "name": "Plank Shoulter Taps",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      8,
+      6
+    ],
+    "equipment_ids": [
+      4
+    ]
+  },
+  {
+    "id": "b5747ee9-bbc5-53a7-bf8f-74bc13ecb8a7",
+    "name": "Plank with Alternating Leg Lift",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "8ab10760-438e-5f80-8508-374c54817fd6",
+    "name": "Plank-to-Elbow Extension",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      6,
+      5
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "eed7886f-04b8-5a6a-8371-caeb621b7189",
+    "name": "Plantarflexion Stretch with Band",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      11
+    ]
+  },
+  {
+    "id": "58772916-07cc-58d9-8f5e-f15e6d6a7ca0",
+    "name": "Plate Pinch Hold",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "9ef06996-3d87-5b6b-a1d6-7fbb53a858a7",
+    "name": "Plate twist",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14,
+      6
+    ],
+    "equipment_ids": [
+      4
+    ]
+  },
+  {
+    "id": "ab719270-84e4-5733-9d00-8684623f2c18",
+    "name": "Power Clean",
+    "category_id": 7,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "9d176215-6696-5d89-962e-4ca5b70b048f",
+    "name": "Preacher Curl - Externally Rotated",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "30a94cc0-0cea-58aa-a0d7-c7e36049a903",
+    "name": "Preacher Curl - Internally Rotated",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "5d874264-16e8-53e5-a7d6-60940669c930",
+    "name": "Preacher Curls",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      13
+    ],
+    "equipment_ids": [
+      2
+    ]
+  },
+  {
+    "id": "6f3d6df5-6ab8-5f1b-986a-1df963481468",
+    "name": "Prisoner Squat",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "facf1b96-4d74-59f3-aa14-6723c119d88e",
+    "name": "Prone Scapular Retraction - Arms at Side",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      9
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "cfc06529-4f63-5237-8599-c0ebb73cd4f6",
+    "name": "Pseudo Planche Push-up",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "c534a3b7-4179-5031-8cfe-3c97530d4a99",
+    "name": "PULL OVER POLEA ALTA",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12,
+      3
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "666548ae-9d95-59d2-a8bb-35c7e86b81c8",
+    "name": "Pull Ups on Machine",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "e7a4dbe2-ba2e-51e6-ad8c-de129f086711",
+    "name": "Pull-up Isometric Hold",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1,
+      12,
+      9
+    ],
+    "equipment_ids": [
+      6
+    ]
+  },
+  {
+    "id": "83d1c021-6a94-544b-b6c8-a8c1b402be92",
+    "name": "Pull-ups",
+    "category_id": 1,
+    "weight_mechanic": "bodyweight",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": [
+      6
+    ]
+  },
+  {
+    "id": "fd3a8b77-3e30-593f-8174-54cdfc7f8338",
+    "name": "Pull-Ups (Neutral Grip)",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "722eaed0-8490-5556-bf2f-89ec8abf1d46",
+    "name": "Pull-Ups (Wide Grip)",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "3976eb2b-691c-5a70-87f2-cc87132c89be",
+    "name": "Pullover",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "cf479dcb-34a0-54a9-a145-3aaf9c419ce0",
+    "name": "Pullover Machine",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "bbf77558-98b8-5111-990e-57d633539173",
+    "name": "Pullup on fingerboard",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "336ffca2-d88b-5af7-9359-e92627b9e1eb",
+    "name": "punches",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      5
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "4d08096a-bc87-5396-8c16-e68e8f3f2081",
+    "name": "Push OHP",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      8,
+      10
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "ceb3b443-900b-5dd4-ba88-13dfbcaf70e5",
+    "name": "Push Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      9
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "9f67f15b-91a7-5cd4-8387-f51460d70065",
+    "name": "Push-Up",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "b4ed9393-e098-5972-9046-b11845e8c1b8",
+    "name": "Push-up rotations",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "67e27991-fadd-52ed-a5a8-61dc4985393e",
+    "name": "Push-Ups",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "f4ad208e-b190-55c2-aa8b-f2904bbdd8de",
+    "name": "Push-Ups | Decline",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      8,
+      9
+    ]
+  },
+  {
+    "id": "c131f29b-4206-5c43-94e7-a396323185df",
+    "name": "Push-Ups | Incline",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      8,
+      9
+    ]
+  },
+  {
+    "id": "3b4ab391-4e2f-57c6-a7a3-cd12ea83730a",
+    "name": "Push-Ups | Parallettes",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "e9e02b73-27b5-51a8-8cfb-fa605d63e593",
+    "name": "Quadriped Arm and Leg Raise",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      8,
+      3,
+      9
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "e9f590c3-1a13-595f-899c-f3109dabb667",
+    "name": "Quadruped thoracic rotation left",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "989a085f-388d-5ad9-ac85-6122cf99de18",
+    "name": "Quadruped thoracic rotation right",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "93e7a75f-d776-5d5a-a7e9-233ebe39c956",
+    "name": "Rack Deadlift",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "00ba2008-6ee3-5f69-9b4e-c780a78e44ea",
+    "name": "Reach ups",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "ca92c351-e3d1-5b73-9490-6171c654e0fc",
+    "name": "Rear Delt Raise",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      9
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "cb88e401-fcaa-56c4-b48e-dba218787ed4",
+    "name": "Rear Delt Raises",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "682b45ca-2691-59ad-b8ad-98585304c26b",
+    "name": "Recruitment Pulls",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": []
+  },
+  {
+    "id": "49f51061-b68f-56fa-b3d5-733b03e7a5b2",
+    "name": "Recumbent Bike",
+    "category_id": 2,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11,
+      7,
+      8,
+      10
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "6b866108-4b09-5347-ba86-8a05c8122e91",
+    "name": "Remada unilateral no cabo",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": [
+      6
+    ]
+  },
+  {
+    "id": "452b685d-90f2-513b-baa4-7ff0498a775e",
+    "name": "Renegade Row",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12,
+      9
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "5f522096-2658-5d3e-a6bd-b2037dc35167",
+    "name": "Rest (for timed workouts)",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": []
+  },
+  {
+    "id": "17a4c5b0-1f29-59c6-9135-aef4f4e37f6d",
+    "name": "Reverse Bar Curl",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      2
+    ]
+  },
+  {
+    "id": "1c8b8b9d-6301-5842-85e6-20c5f83a9237",
+    "name": "Reverse Cable Flye",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "f8a95d25-7f1b-50e1-b14b-b13320e5bdae",
+    "name": "Reverse Curl",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1,
+      13
+    ],
+    "equipment_ids": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "c7ac5e3d-22ec-578c-a983-7e298c497f7b",
+    "name": "Reverse EZ Bar Cable Curls",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      2
+    ]
+  },
+  {
+    "id": "6e77e0c6-51d2-593b-8c4d-cc2a37832876",
+    "name": "Reverse Fly Standing",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      9
+    ],
+    "equipment_ids": [
+      11
+    ]
+  },
+  {
+    "id": "20cb113a-af51-5826-9ab8-f6716c996427",
+    "name": "Reverse Grip Barbell Curls",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "25fdd4d0-7a24-5af8-83ef-fdf378b67ada",
+    "name": "Reverse Grip Bench Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4,
+      5
+    ],
+    "equipment_ids": [
+      1,
+      8
+    ]
+  },
+  {
+    "id": "0887bb63-7c74-529f-a376-e8efe2c085af",
+    "name": "Reverse Lunges",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "fc08402d-21bd-5a6a-83a1-629e574c13c2",
+    "name": "Reverse Nordic Curl",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "27d4ae62-b063-5278-ac40-3cc6f3317c1d",
+    "name": "Reverse Plank",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": []
+  },
+  {
+    "id": "3849cb50-7a70-5cb5-9345-79adccf30f40",
+    "name": "Reverse Preacher Curl (Close Grip)",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      2
+    ]
+  },
+  {
+    "id": "7f371a71-590c-5eb5-9e72-a6244c95b225",
+    "name": "Reverse Snow Angel",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      9
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "98c5f2ca-627f-5ef4-8bdb-d5e40b84f360",
+    "name": "Reverse Wood Chops",
+    "category_id": 4,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8,
+      12
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "0a0c1361-f997-5d76-b233-e3460d8037b8",
+    "name": "Right levator scapulae stretch",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "899beb76-6373-5ff5-832c-fc0f9d232b5e",
+    "name": "Right neck stretch",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "ee9edd49-1214-5cd4-9602-b3e0c705761a",
+    "name": "Ring Dips",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "55f7c20c-85dc-516b-b1c2-283ea34ad869",
+    "name": "Rocking Triceps Pushdown",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": [
+      2
+    ]
+  },
+  {
+    "id": "52e84732-c3fa-5798-9d3a-dd2049d71145",
+    "name": "Roll Down",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "47fd6afb-9105-5e10-8925-356acd810a80",
+    "name": "Roman Chair",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": []
+  },
+  {
+    "id": "0598569c-4ebe-5500-b2b9-bf1ec82f05ab",
+    "name": "Romanian Deadlift",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11,
+      8
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "4fe946ec-ed2a-59d3-a419-77036271230c",
+    "name": "Romanian deadlift, single leg",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11
+    ],
+    "equipment_ids": [
+      3,
+      10
+    ]
+  },
+  {
+    "id": "903fc411-ff57-5c03-927b-d5c1edc995ab",
+    "name": "Rope Pullover/row",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": [
+      9
+    ]
+  },
+  {
+    "id": "5e370f89-179d-5e68-886e-a559d7767a04",
+    "name": "Rotary Torso Machine",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      6
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "1b68e087-577f-5a98-8589-6c7e4dabd0b4",
+    "name": "Row",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12,
+      9
+    ],
+    "equipment_ids": [
+      1,
+      3,
+      6
+    ]
+  },
+  {
+    "id": "6e143f8f-7906-55c7-8c56-8a88c4153740",
+    "name": "Rowing Machine",
+    "category_id": 2,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      1,
+      11,
+      13,
+      7,
+      8,
+      12,
+      14,
+      10,
+      6,
+      3,
+      15,
+      9
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "583ec8ed-45e8-5f6d-b5d4-fe765fa1e160",
+    "name": "Rowing seated, narrow grip",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "b43ae26d-710c-5713-bc58-6d0ba7811e01",
+    "name": "Rowing with TRX band",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": [
+      7,
+      11
+    ]
+  },
+  {
+    "id": "47a266f6-2b59-5cf5-9afd-351d8c0f1562",
+    "name": "Rowing, Lying on Bench",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "8f983914-42cb-505e-8634-b17dca668da5",
+    "name": "Rowing, T-bar",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "6c9170ca-4018-52bd-96f9-8d78a94bcccf",
+    "name": "Rubber Band Glute Kickback",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8
+    ],
+    "equipment_ids": [
+      11
+    ]
+  },
+  {
+    "id": "0bc03946-7081-5cdd-9c36-3f63ee03f153",
+    "name": "Run",
+    "category_id": 2,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": []
+  },
+  {
+    "id": "9a618d02-b914-5868-abdd-9b9c33424f28",
+    "name": "Run - Interval Training",
+    "category_id": 2,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": []
+  },
+  {
+    "id": "e4d4eb35-dee5-51af-9db0-289144c38be6",
+    "name": "Run - Treadmill",
+    "category_id": 2,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": []
+  },
+  {
+    "id": "961a7144-c0b0-5133-bd98-29641ba0b123",
+    "name": "Russian Twist",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12,
+      14,
+      6
+    ],
+    "equipment_ids": [
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "id": "c45efd1d-514f-5419-b083-e29652de5da5",
+    "name": "Scapula Pulls",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12,
+      9
+    ],
+    "equipment_ids": [
+      6
+    ]
+  },
+  {
+    "id": "153f355c-94cd-5c0c-9931-bed5e0397b3e",
+    "name": "Schwimmen",
+    "category_id": 2,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": []
+  },
+  {
+    "id": "7fe21a4f-0da8-55b1-bd10-2693bb5353c8",
+    "name": "Scissors",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      6
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "8c11c70f-085b-59c5-bdf7-79b8d5ddc736",
+    "name": "Scorpion Kick",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "195df1e0-2376-5df9-b0d2-9601c04a4533",
+    "name": "Seated Bench Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      8
+    ]
+  },
+  {
+    "id": "81c0898c-627a-5936-92da-16ff0777f162",
+    "name": "SEATED CABLE MID TRAP SHRUG",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "b3866859-0f4e-5d78-ad47-a8becfae5560",
+    "name": "Seated Cable Row",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "6c9f62ba-4840-5a8b-a5ad-7744ad71d186",
+    "name": "Seated Cable Rows",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "f9f959fd-8d2c-5056-8fe4-a6a5438fb439",
+    "name": "Seated Corkscrew",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14,
+      6
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "57490be4-4358-587d-859c-00338d59d89c",
+    "name": "Seated Dumbbell Calf Raise",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      7
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "979b2e60-882b-5465-a9a2-7b034a23bcf2",
+    "name": "Seated Dumbbell Curls",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "bcddfe6d-572a-5281-99ee-1284a6b0bceb",
+    "name": "Seated Dumbbell Side Lateral",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "cdb94174-43d4-5119-8f90-d5ee81aed352",
+    "name": "Seated Dumbbell Triceps Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": [
+      8,
+      3
+    ]
+  },
+  {
+    "id": "4d984616-daa7-5f7f-9ff8-513f370604c3",
+    "name": "seated figure four",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8
+    ],
+    "equipment_ids": [
+      8
+    ]
+  },
+  {
+    "id": "67073481-39b5-5a9d-b83b-d06d46926761",
+    "name": "Seated Hip Abduction",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "82ae61f7-cebe-5d85-ab22-a5cf923e3a1b",
+    "name": "Seated Hip Adduction",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "5c34a4a0-5a8c-5f18-99cd-daa4367261ce",
+    "name": "Seated Knee Tuck",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      6
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "015969ba-197b-5fa5-8298-24b0017c6734",
+    "name": "Seated Machine Triceps Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "a3e87537-ad41-565a-9baf-8a5ea4d32400",
+    "name": "Seated rear delt rise",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "090556f2-258c-5182-b038-371bfd3ace42",
+    "name": "Seated Row (Machine)",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "58b0389e-2b35-532a-9be9-26d778d25b53",
+    "name": "Seated Unilateral Cable Row",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12,
+      3
+    ],
+    "equipment_ids": [
+      8
+    ]
+  },
+  {
+    "id": "6959f375-2f3c-59e0-a908-1194cdf6649d",
+    "name": "Seated W Curl",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1,
+      13
+    ],
+    "equipment_ids": [
+      8,
+      3
+    ]
+  },
+  {
+    "id": "517d92fe-bc45-54bb-8fb8-4b51474f03a0",
+    "name": "Shotgun Row",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "d4e3178c-e7cc-51b7-ae28-6b261c133122",
+    "name": "Shoulder dislocates",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": []
+  },
+  {
+    "id": "cb2b5bb0-46e3-5d4d-b47d-d429f996c3aa",
+    "name": "Shoulder Dumbbell Pendular Exercise",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      12,
+      4,
+      9
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "40edef16-e3d4-569c-974b-7d2010a40e90",
+    "name": "Shoulder External Rotation (Cable)",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "b06ac995-3b0b-5da5-8643-2d01953b74b0",
+    "name": "Shoulder External Rotation with Dumbbell",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      13
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "4803820b-4ba5-58d6-8c49-a7eac6d549a7",
+    "name": "Shoulder Internal Rotation (Cable)",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "58a36666-3f82-55ed-896a-e1d28d13ef26",
+    "name": "Shoulder Press (Dumbbell)",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "8149fa9b-da80-5c20-b322-97a2c942fc28",
+    "name": "Shoulder Press, Barbell",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "8c52b3ca-1059-5f8e-a6f1-c6f784c9b260",
+    "name": "Shoulder Press, Dumbbells",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "590faacf-ab72-5ee4-8cb6-c862b27c859b",
+    "name": "Shoulder Press, on Machine",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "e591ccec-d0e1-5251-b5e4-59843eabf37a",
+    "name": "Shoulder Press, on Multi Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "d69c8f89-2932-5382-a6a7-57818e8e9107",
+    "name": "Shoulder Raise (Dumbbell)",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "cc0e1d6d-c137-5021-a535-10506335bcb4",
+    "name": "Shoulder Raise Side and Front DB",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "f355f455-19dc-50ac-8d88-eee3271edb7b",
+    "name": "Shoulder Shrug",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      9
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "23cbca70-3473-52ac-bea1-7bf6a12406a3",
+    "name": "Shoulder width three-point push-up",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "1b4599e0-d770-55ab-bd90-8d4a82c18ae1",
+    "name": "Shrimp Squat",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "d9c17875-f683-55e6-a015-95327da6bfad",
+    "name": "Shrugs on Multipress",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "d50c18ca-61d7-5b97-91ab-cc08a9e5ab2f",
+    "name": "Shrugs, Barbells",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "529820d2-8c30-5708-bc49-68c35ed122df",
+    "name": "Shrugs, Dumbbells",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "3a6c1c10-f94c-5f2c-918e-9870b3943065",
+    "name": "Side Bend",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "e2b66224-4901-55e1-9949-5f8615eea6b9",
+    "name": "Side Bends on Machine",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "3afb1815-82a6-5faa-b058-3f11d7fdc908",
+    "name": "Side Crunch",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14
+    ],
+    "equipment_ids": [
+      4
+    ]
+  },
+  {
+    "id": "51a06a75-f43e-5601-b402-8a8ecbab2bfe",
+    "name": "Side Dumbbell Trunk Flexion",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "dd2f2281-de36-54c4-9587-ba57d2470f7b",
+    "name": "Side Lateral Raise (Cable)",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "745864c9-3736-51ac-bb4f-60d5b07c5248",
+    "name": "Side Lying Hip Abduction",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "43c47b28-1aa7-52cb-927a-70b69e201a3a",
+    "name": "Side Plank",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      6
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "7b8ccb8e-1d6f-5297-9079-31ebde95a3ba",
+    "name": "Side Plank",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "18e9e4f4-dd17-5613-b03a-935832a0b7de",
+    "name": "Side plank right",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "0e476c36-b246-543a-864c-ed10b507b612",
+    "name": "Side Slides + Squats",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "477f124a-11b2-5598-813b-538f69b6eacc",
+    "name": "Side Split Squats Left",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "66a94028-d612-5ac3-ba36-9b4878f2e3f6",
+    "name": "Side Split Squats Right",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "ed5b7c0d-0602-55aa-8f40-1a3a37d14fd0",
+    "name": "Side Straight-Arm Pulldown (Cable)",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "d5efa421-65fb-5b1b-a46d-031687c4644f",
+    "name": "Side to Side Push Ups",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      14,
+      4,
+      5
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "f18e8c70-72ba-5127-ab24-fe5bb5bbfef1",
+    "name": "Side-laying interior rotation",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      9
+    ],
+    "equipment_ids": [
+      1,
+      8,
+      3
+    ]
+  },
+  {
+    "id": "2425fe7c-0132-5962-8b44-19dfbb66dc52",
+    "name": "Side-lying External Rotation",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": []
+  },
+  {
+    "id": "01d42aa6-0133-55b8-b609-15c4196e8972",
+    "name": "Single Arm Plank to Row",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      1,
+      13,
+      12,
+      14,
+      6,
+      3
+    ],
+    "equipment_ids": [
+      10
+    ]
+  },
+  {
+    "id": "266d8867-a7ba-52b6-b879-eda0f6291efc",
+    "name": "Single arm row",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": [
+      9
+    ]
+  },
+  {
+    "id": "75faa832-cc50-511c-b27a-bfcb923d0893",
+    "name": "Single Leg Extension",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "1aacb811-f4cd-5e45-8c1e-16f4d4b7fe5a",
+    "name": "Single Leg Glute Bridge",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "acc4a2f5-c5a6-5526-b01f-abca9d3a6bd5",
+    "name": "Single Leg Hamstring Stretch",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "41a54d12-f93f-540e-b809-c26911775ffb",
+    "name": "Single Leg RDL",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "49dcc216-e4d0-5e63-8b81-a0539e2b505c",
+    "name": "Single Leg RDL",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11,
+      8
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "fd126c50-b3ed-589b-b995-bafbef4a6656",
+    "name": "Single-arm Preacher Curl",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "0319444f-cb6b-509a-a394-129e6ca97b7e",
+    "name": "Single-Leg Deadlift with Dumbbell",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11,
+      8
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "149d65a6-c936-5bde-a7bf-5f205d1a41e5",
+    "name": "Single-Leg Lunge with Kettlebell:",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      7,
+      8,
+      10
+    ],
+    "equipment_ids": [
+      10
+    ]
+  },
+  {
+    "id": "570d88b4-c549-5fbb-878a-5a38d64a0712",
+    "name": "Single-leg side glute press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      7,
+      8,
+      10
+    ],
+    "equipment_ids": [
+      9
+    ]
+  },
+  {
+    "id": "2aee6f18-c5b5-5b73-8e63-90c29132e46a",
+    "name": "Sit & Reach",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11
+    ],
+    "equipment_ids": [
+      4
+    ]
+  },
+  {
+    "id": "06b9c7b6-ea8e-5d19-8a75-f3bb29ded4ed",
+    "name": "Sit Up Elbow Thrust",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14,
+      6
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "72b3b6bb-2729-5f54-97b5-0ad40f4f087c",
+    "name": "Sit-ups",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      6
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "30dd7d8c-685e-5e7b-b07b-4647cba4d8cd",
+    "name": "Sitting Calf Raises",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      15
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "cf0f98a5-5683-5e61-8e94-26c09d00ccf1",
+    "name": "Sitting Calf Stretch (Dorsiflexion)",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      7,
+      15
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "dd51f43f-1822-5205-8541-700c70db49fc",
+    "name": "Ski Machine",
+    "category_id": 2,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      7,
+      12,
+      9,
+      5
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "b0373f81-1a49-5915-b8fd-248e7038cced",
+    "name": "Skipping - Standard",
+    "category_id": 2,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      7
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "b7db7ca0-aadf-5eff-85c2-88dc776ebf0a",
+    "name": "Skullcrusher Dumbbells",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": [
+      8,
+      3
+    ]
+  },
+  {
+    "id": "87d2ddc2-1513-5627-9d53-db7cab1e7a8a",
+    "name": "Skullcrusher SZ-bar",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": [
+      8,
+      2
+    ]
+  },
+  {
+    "id": "ae583a7e-e276-5898-96ed-f741e1a98d07",
+    "name": "Skydiver with arms in T-position",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "510ec4c4-07d8-5fb5-b632-7b657286b612",
+    "name": "Sled Push",
+    "category_id": 6,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      7,
+      8,
+      10
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "c1bdd826-217c-55ce-8efd-fb7b736187b1",
+    "name": "Sleeper Stretch",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "d1e1314d-6634-5eb0-abfc-baa6852404af",
+    "name": "Sliding Lateral Lunge",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11,
+      8,
+      10
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "d68fe61b-c528-58a1-81b9-c1dfe8ecf390",
+    "name": "Sloper hanging",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "ad11bd0b-3a2e-59a2-953d-1b1cfa9abc3f",
+    "name": "Smith Machine Close-grip Bench Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "cde9b65b-2623-508b-908b-419782916b47",
+    "name": "SMITH MACHINE SLIGHT INCLINE PRESS",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "41e98fdd-983a-53bf-ae38-3370bb4912f7",
+    "name": "Smith Machine Split Squat",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11,
+      10
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "aa9203fc-1d90-5abd-9cdc-a7f8cbb733c7",
+    "name": "Smith machine squat",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8,
+      10
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "9a268602-f54d-5484-9443-02a998c614f2",
+    "name": "Smith Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": [
+      9
+    ]
+  },
+  {
+    "id": "ff9b4b51-d93f-5e07-80c4-841332f85cd0",
+    "name": "Snap Down",
+    "category_id": 4,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11,
+      8,
+      10
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "a5acc8ab-f6dc-5b1d-b73d-7e9fc909f911",
+    "name": "Snatch",
+    "category_id": 7,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "48983905-ffb3-5a42-84c9-49afbd87c9bb",
+    "name": "Snatch OL",
+    "category_id": 7,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      11,
+      8,
+      10
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "1117f0f3-821e-54e8-b74c-dc318ebb6c27",
+    "name": "Speed Deadlift",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11,
+      8
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "420ee55e-a086-5a4b-aff7-d233b49ffc7c",
+    "name": "Spider Curl",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": [
+      9
+    ]
+  },
+  {
+    "id": "fbdc43bb-12a8-514e-bf4d-763b117f3396",
+    "name": "Splinter Sit-ups",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "44ef2021-7ba8-57d0-9673-5f981d0306e9",
+    "name": "Split Squats Left",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "52011137-77b7-5d7b-aff9-6449adc384a1",
+    "name": "Split Squats Right",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "144f3e23-00c9-54c4-b320-0106214c5c42",
+    "name": "Squat Jumps",
+    "category_id": 4,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "6229b872-2fda-58c5-a12a-1242386e6bbf",
+    "name": "Squat Thrust",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8,
+      10,
+      6,
+      15
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "74b96d0c-984d-593f-a77a-97d7e3b2df06",
+    "name": "Squats",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "0c59648e-715c-537a-a669-ecc0980e5a1b",
+    "name": "Squats on Multipress",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "d00f2c13-aebf-58fe-a7a5-8cfa2d4dfc95",
+    "name": "Stair Master",
+    "category_id": 2,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11,
+      7,
+      8,
+      10
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "90dff5ae-cd5b-561e-9263-134f78c02b41",
+    "name": "Standing Adduction (Cable)",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": []
+  },
+  {
+    "id": "a51500f1-03c7-5012-ac14-b2e5e215394c",
+    "name": "Standing Bicep Curl",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1,
+      13
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "56c81e5f-542e-5089-883a-d57683e9a5d4",
+    "name": "Standing biceps stretch left",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      1,
+      4
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "891fbe00-9bb9-504d-927f-bb43dd3045d9",
+    "name": "Standing biceps stretch right",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      1,
+      4
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "58571ca7-7fd7-5498-915f-fbe7d4283ec1",
+    "name": "Standing Calf Raises",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      7
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "079af2dc-24bd-55af-85a3-4bfb2d467c31",
+    "name": "Standing Calf Stretch",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      7
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "e22247cb-fb6d-5383-9262-df0300df908b",
+    "name": "Standing Dowel Shoulder press",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "d5c27b0b-d60c-5622-aee5-17e47805cf4b",
+    "name": "Standing Pancake",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "0e32fa5b-ff92-5891-aaa8-200824b61e34",
+    "name": "Standing Pancake Good Morning",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "33e1ac3f-cdd0-5506-8a9a-ac6ffd90755a",
+    "name": "Standing Rope Forearm",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": []
+  },
+  {
+    "id": "7f6bd833-02ef-55bc-afa8-44096e3306ce",
+    "name": "Standing Side Crunches",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "4e9391a2-69f8-5bb9-9504-3aa029c862de",
+    "name": "Standing Soleus Stretch",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      15
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "68dd73b4-31fd-55e6-b3d0-818b674a7146",
+    "name": "Stationary Bike",
+    "category_id": 2,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": []
+  },
+  {
+    "id": "3ff4cdf9-c180-5f34-989d-834e4b443f4e",
+    "name": "Stationary Bike Cardio",
+    "category_id": 2,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "05b0a6e1-aa58-56ef-b10f-70c5d6358fcd",
+    "name": "Step-ups",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      8
+    ]
+  },
+  {
+    "id": "4669572d-8a88-5b5b-8033-fee94a558abe",
+    "name": "Stiff-legged Deadlifts",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "72f9bf9c-7e75-55dd-80b3-29862576c529",
+    "name": "Straight Bar Cable Curls",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "2d68401b-1f92-540c-a650-efeb876cf2d1",
+    "name": "Straight Bar Cable Front Raise",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": [
+      2
+    ]
+  },
+  {
+    "id": "ca0cbbb7-f4ce-514c-9b1c-b55ff887cd0b",
+    "name": "Straight-arm Pull Down (bar Attachment)",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "223b9ded-a4db-5d0f-bfe3-7ade1eff9d19",
+    "name": "Straight-arm Pull Down (rope Attachment)",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "95da56cc-4424-560e-9527-a0979224d018",
+    "name": "Straight-Arm Pulldown (Cable)",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "10b98293-7f24-555e-b055-6f2800201b39",
+    "name": "Sumo Deadlift",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "aebde55f-3435-5cae-8555-e4a2b78e1593",
+    "name": "Sumo Squats",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8,
+      10
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "9d6fb185-d104-5b05-b7d2-527030ae15d2",
+    "name": "Superman",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8,
+      12
+    ],
+    "equipment_ids": [
+      4
+    ]
+  },
+  {
+    "id": "36b24641-f0ba-5279-8a05-1646b9f39103",
+    "name": "Supine press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      9
+    ],
+    "equipment_ids": [
+      1,
+      8
+    ]
+  },
+  {
+    "id": "49d72678-3c20-54be-b8da-5d60afe61bbd",
+    "name": "Suspended Crosses",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "f0233803-30e1-5cb3-a13f-1f543920b7ef",
+    "name": "Swimming 50m sprints",
+    "category_id": 2,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": []
+  },
+  {
+    "id": "931e2e72-6211-53f5-860e-461501d66847",
+    "name": "T-Bar row",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12,
+      9
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "88b65139-7697-5ef1-938a-3908e96c106c",
+    "name": "Talons fesses",
+    "category_id": 2,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      7
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "da6ee059-ce4a-551b-b002-2ed3a2157b4f",
+    "name": "Thruster",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2
+    ],
+    "equipment_ids": [
+      1
+    ]
+  },
+  {
+    "id": "428dce67-a12c-5928-aa42-72433b5d1d6a",
+    "name": "Tibialis raises",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "5ed8a686-7d30-5683-bdd4-c362964001c9",
+    "name": "Toe Taps",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      6
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "670c3f42-139d-5425-bbdb-3fde294df4d3",
+    "name": "Toe Touch",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11,
+      8
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "0b4c688d-411b-58dc-9d68-73784e5629b8",
+    "name": "Toes to bar",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      6
+    ]
+  },
+  {
+    "id": "4baa2412-a0ce-534f-a070-20ee590c717e",
+    "name": "Torso Rotation Stretch",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "b09c81c0-b2b7-5703-a5ab-e6ce879fdb85",
+    "name": "TORSO TWIST",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      6
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "81c01b8b-28ad-5ba8-b555-333a6c4d42a0",
+    "name": "Towel Superman",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "5a9ef51c-e12d-5349-a7d5-5ff0a2616bc7",
+    "name": "Trap press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      9
+    ],
+    "equipment_ids": [
+      1,
+      8,
+      3
+    ]
+  },
+  {
+    "id": "7090be5c-5a99-56c5-8f1d-1c37c53266bf",
+    "name": "Trazioni impugnatura inversa",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1,
+      12
+    ],
+    "equipment_ids": [
+      6
+    ]
+  },
+  {
+    "id": "7b9c3333-7adb-52a5-97e4-018e96c51d9d",
+    "name": "Treadmill Cardio",
+    "category_id": 2,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "393f051e-8d8d-5378-bff2-f7ebebadd2c8",
+    "name": "Tricep Dumbbell Kickback",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "bdddd6fc-cf89-5cf8-82fa-2b1f2bc3e14c",
+    "name": "Tricep Kickbacks",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": [
+      8,
+      3
+    ]
+  },
+  {
+    "id": "232abcc5-3a86-529f-9b2c-0763277b780b",
+    "name": "Tricep Pushdown on Cable",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "eeffa674-f591-55a0-88c2-0a478d284d94",
+    "name": "Triceps Dips (Assisted)",
+    "category_id": 1,
+    "weight_mechanic": "assisted",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "43bef01b-866d-52e5-a4c0-f2573d802400",
+    "name": "Triceps Extensions on Cable",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "7e689c03-535d-5608-9d50-fb0c1157bec7",
+    "name": "Triceps Extensions on Cable With Bar",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "ebd2d1fe-31c8-5ac4-85c8-1c9c3db9f8e5",
+    "name": "Triceps Machine",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "1985628e-9712-5a5e-bed7-47e00a31af23",
+    "name": "Triceps Overhead (Dumbbell)",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "3f7e948d-68fa-5838-baa0-4b972e88aa64",
+    "name": "Triceps Pushdown",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "d615da83-9a26-57b6-8c41-ac001f5fd2d5",
+    "name": "Triceps stretch left",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "5c6d6e6a-15a5-55b5-857a-dcd22a4498eb",
+    "name": "Triceps stretch right",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "1fa51241-9cdf-532f-9a66-dd85a463989c",
+    "name": "Trunk Rotation With Cable",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "71938a92-abdc-5211-b9d3-c266b75dd378",
+    "name": "TRX dips",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "71318005-6db2-5222-aeeb-ec200b739e21",
+    "name": "TRX gorilla biceps curl",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      13
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "9a7b07c1-6619-59b3-be49-eaa7e2d33fd4",
+    "name": "TRX hammer curl",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "b05c4cda-3a4b-5d16-ab26-0a22632993ab",
+    "name": "TRX Obliques",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14,
+      6,
+      3
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "2d755317-f1da-5799-b02c-a9051e2aae50",
+    "name": "TRX roll out",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      6
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "7b729fbe-625b-5e45-84ee-b5b1dbba2bf5",
+    "name": "TRX Rows",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      1,
+      12
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "3c8f5ca4-4804-5986-90cc-e3b9c5be73d8",
+    "name": "Trx Single Arm Bicep Curl",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1,
+      13
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "dc12e9ee-3195-578d-8f8d-3ade9fa4724f",
+    "name": "TRX Tricep Extension",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      5
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "bcadb0a3-39c9-5448-bbf8-0ced4c2fbdd5",
+    "name": "Tuck L-sit",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      6
+    ],
+    "equipment_ids": [
+      8
+    ]
+  },
+  {
+    "id": "4e9d1f0a-d141-513a-ae7b-f196950e1e0e",
+    "name": "Turkish Get-Up",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      8,
+      14,
+      3
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "709e62d5-a951-500b-a25d-9030b6adcaa9",
+    "name": "Typewriter Pull-ups",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1,
+      12
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "c078f394-ed08-50e8-b74b-cb2b0c96736b",
+    "name": "Underhand Lat Pull Down",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "0dc8ad54-8edd-56fc-aa03-651a91db1132",
+    "name": "Unilateral Kneeling Lat Pulldown",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      13,
+      14
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "895aba22-4c99-55df-8280-4fe05428a3c1",
+    "name": "Upper Back",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      9
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "2eda464d-1314-5cde-9c5c-8d42b586df36",
+    "name": "Upper External Oblique",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14
+    ],
+    "equipment_ids": [
+      6
+    ]
+  },
+  {
+    "id": "c1ef81a5-7067-52c5-bd57-d6285eddfb0c",
+    "name": "Upright Row w/ Dumbbells",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      9
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "fbae4e8b-31b5-5124-93ec-177aefae9c89",
+    "name": "Upright Row, on Multi Press",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      9
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "139875df-62cd-5e77-8794-e9198df3bbd4",
+    "name": "Upright Row, SZ-bar",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      9
+    ],
+    "equipment_ids": [
+      2
+    ]
+  },
+  {
+    "id": "7523b422-18bc-552a-891b-f1544668d308",
+    "name": "V-BAR PULL DOWNS",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "92e60ec6-7b27-5cf1-b956-756e6479d094",
+    "name": "V-Bar Pulldown",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": []
+  },
+  {
+    "id": "fb2dc69c-4540-545d-a626-afc8c157ce2a",
+    "name": "Vpushup",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      4,
+      10,
+      6,
+      5
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "cfad195c-1b98-528c-80e6-1b004d70787c",
+    "name": "W-Raise",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14,
+      6
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "be918ac8-7ac8-5165-b559-f8d1e42232ef",
+    "name": "Walking",
+    "category_id": 2,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11,
+      7,
+      8,
+      12,
+      14,
+      10,
+      6
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "49318267-e4b5-5a72-89e9-0526aca67bca",
+    "name": "walking bridge",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      6
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "39c2205d-fb77-5fbe-83c1-094351071de9",
+    "name": "Wall Angels",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      9
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "05da93f3-1a48-5579-8101-08934bbe9d45",
+    "name": "Wall balls",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      8,
+      10
+    ],
+    "equipment_ids": [
+      5
+    ]
+  },
+  {
+    "id": "b5309f39-19e8-5d86-bea3-bd2d06fe6fdf",
+    "name": "Wall Drills",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      10
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "6e598596-990b-5a99-8a29-8c664075e206",
+    "name": "Wall Handstand",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "1dddeb76-8bac-5cd6-ac68-df9905861866",
+    "name": "Wall Pushup",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      4,
+      5
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "87490f1d-dd27-5fe3-b5b8-5587bd14fd10",
+    "name": "Wall Slides",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1,
+      11,
+      4,
+      9,
+      5
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "b11467c6-16c1-5d89-b618-6ec96a95c3c6",
+    "name": "Wall Squat",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      11,
+      10
+    ],
+    "equipment_ids": [
+      7
+    ]
+  },
+  {
+    "id": "a9cc2c92-fe83-526e-a201-e401cc7f3187",
+    "name": "Wall-sit",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      8,
+      10
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "e6497804-2407-59de-b762-10af08c905c7",
+    "name": "Weighted Crunch",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "b8b0b350-c344-5b8c-bbca-b0bbc2431f92",
+    "name": "Weighted Step-ups",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": []
+  },
+  {
+    "id": "655ac204-148f-5951-b94b-c2ec4e695b3b",
+    "name": "Wide Grip Lat Pulldown",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12,
+      9
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "9024e27e-8af6-5943-b15a-a9ff05c15e6d",
+    "name": "Wide Pull Up",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": [
+      6
+    ]
+  },
+  {
+    "id": "7476ca0f-d05c-514f-af37-d0ba4de2e835",
+    "name": "Wide-grip Pulldown",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      12
+    ],
+    "equipment_ids": []
+  },
+  {
+    "id": "88d0b085-8e3a-5193-8aed-50b6fc6cd2f2",
+    "name": "Windshield Wipers",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      14,
+      6
+    ],
+    "equipment_ids": [
+      6,
+      7
+    ]
+  },
+  {
+    "id": "607b979c-0911-5570-9fd3-3e33187b74dc",
+    "name": "Wrist curl, dumbbells",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      16
+    ],
+    "equipment_ids": [
+      3
+    ]
+  },
+  {
+    "id": "67487a5c-9bb0-5c06-b649-ceecca5760db",
+    "name": "Yoga exercise: Cow-cat",
+    "category_id": 3,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      2,
+      12,
+      9
+    ],
+    "equipment_ids": [
+      4
+    ]
+  },
+  {
+    "id": "fb8d403c-54a4-53ea-8ea1-7126663312a3",
+    "name": "YWTs",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": []
+  },
+  {
+    "id": "1820a8fa-95bb-5d7a-b99b-d0d5f6985e10",
+    "name": "Zone 2 Running",
+    "category_id": 2,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [],
+    "equipment_ids": []
+  },
+  {
+    "id": "14e3aa61-bfd7-5b61-b528-633c5afa9a28",
+    "name": "Zottman curl",
+    "category_id": 1,
+    "weight_mechanic": "standard",
+    "target_muscle_ids": [
+      1,
+      13
+    ],
+    "equipment_ids": [
+      3
+    ]
+  }
+]
